@@ -1,0 +1,57 @@
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <link href='https://cdn.jsdelivr.net/npm/normalize.css/normalize.min.css' rel='stylesheet' type='text/css' />
+  <script src='https://cdn.tailwindcss.com'></script>
+  <link href='https://cdn.jsdelivr.net/npm/daisyui/dist/full.min.css' rel='stylesheet' type='text/css' />
+  <script src="https://cdn.jsdelivr.net/npm/alpinejs/dist/cdn.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+    .oswald {
+      font-family: "Oswald", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    .image {
+      height: 360px;
+      position: relative;
+    }
+
+    .image img {
+      height: 100%;
+    }
+
+    .image .overlay {
+      bottom: 0;
+      left: 0;
+      mask-image: linear-gradient(210deg, rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 1) 90%);
+      position: absolute;
+      right: 0;
+      top: 0;
+    }
+  </style>
+</head>
+
+<body class="bg-white" x-data="{ movies: [] }" x-init='movies = [{"enable":true,"last_updated_at":"2026-01-09T09:30+05:30","ltrbxd_slug":"eko-2025","name":"Ekō","originalName":"എക്കോ","releaseYear":2025,"runTime":126,"director":{"/director/dinjith-ayyathan/":"Dinjith Ayyathan"},"genre":["Mystery","Drama"],"image":"https://a.ltrbxd.com/resized/film-poster/9/6/5/0/3/6/965036-eko-2025-0-230-0-345-crop.jpg?v=5cd1d62f29","releaseDate":"2025-11-21","two_half":537,"three":2116,"three_half":3827,"four":7575,"four_half":2912,"two":264,"five":2556,"one":46,"one_half":46,"half":16,"average":3.79,"total":19895,"_count":19895,"count":"20T","_rating":3.79,"rating":"3.8","dominant":{"r":8,"g":40,"b":56},"bg":"#082838","fg":"white"},{"enable":true,"last_updated_at":"2026-01-09T09:20+05:30","ltrbxd_slug":"lokah-chapter-one-chandra","name":"Lokah: Chapter One - Chandra","originalName":"ലോകഃ  Chapter One - ചന്ദ്ര","releaseYear":2025,"runTime":150,"director":{"/director/dominic-arun-1/":"Dominic Arun"},"genre":["Fantasy","Adventure","Action"],"image":"https://a.ltrbxd.com/resized/film-poster/1/1/7/3/3/2/4/1173324-lokah-chapter-one-chandra-0-230-0-345-crop.jpg?v=2a812f793d","releaseDate":"2025-08-28","half":66,"five":5157,"two":847,"three":6997,"three_half":11064,"four":16453,"four_half":5304,"one_half":206,"two_half":1875,"one":156,"average":3.68,"total":48125,"_count":48125,"count":"48T","_rating":3.68,"rating":"3.7","dominant":{"r":8,"g":8,"b":8},"bg":"#080808","fg":"white"},{"enable":true,"last_updated_at":"2026-01-09T09:26+05:30","ltrbxd_slug":"ponman","name":"Ponman","originalName":"പൊൻMAN","releaseYear":2025,"runTime":125,"director":{"/director/jyothish-shankar/":"Jyothish Shankar"},"genre":["Comedy","Thriller","Drama"],"image":"https://a.ltrbxd.com/resized/film-poster/1/1/2/7/3/4/7/1127347-ponman-0-230-0-345-crop.jpg?v=c28d617ff2","releaseDate":"2025-01-30","one":39,"two":297,"two_half":743,"three":3487,"three_half":5759,"four":7313,"four_half":1464,"five":1314,"half":16,"one_half":57,"average":3.65,"total":20489,"_count":20489,"count":"20T","_rating":3.65,"rating":"3.7","dominant":{"r":8,"g":8,"b":8},"bg":"#080808","fg":"white"},{"enable":true,"last_updated_at":"2026-01-09T09:27+05:30","ltrbxd_slug":"thudarum","name":"Thudarum","originalName":"തുടരും","releaseYear":2025,"runTime":164,"director":{"/director/tharun-moorthy/":"Tharun Moorthy"},"genre":["Drama","Action","Thriller"],"image":"https://a.ltrbxd.com/resized/film-poster/1/1/4/5/5/0/3/1145503-thudarum-0-230-0-345-crop.jpg?v=9070f2cee0","releaseDate":"2025-04-25","half":54,"one":145,"one_half":165,"two":867,"two_half":1776,"three":5704,"three_half":7290,"four":8228,"four_half":2671,"five":2960,"average":3.52,"total":29860,"_count":29860,"count":"30T","_rating":3.52,"rating":"3.5","dominant":{"r":8,"g":8,"b":8},"bg":"#080808","fg":"white"},{"enable":true,"last_updated_at":"2026-01-09T09:24+05:30","ltrbxd_slug":"padakkalam","name":"Padakkalam","originalName":"പടക്കളം","releaseYear":2025,"runTime":124,"director":{"/director/manu-swaraj/":"Manu Swaraj"},"genre":["Comedy","Fantasy"],"image":"https://a.ltrbxd.com/resized/film-poster/1/1/3/6/2/4/2/1136242-padakkalam-0-230-0-345-crop.jpg?v=362c13f189","releaseDate":"2025-05-08","half":28,"one":90,"one_half":120,"two":585,"two_half":1352,"three":5667,"three_half":7804,"four":6786,"four_half":1249,"five":1244,"average":3.43,"total":24925,"_count":24925,"count":"25T","_rating":3.43,"rating":"3.4","dominant":{"r":248,"g":248,"b":8},"bg":"#f8f808","fg":"black"},{"enable":true,"last_updated_at":"2026-01-09T09:24+05:30","ltrbxd_slug":"ronth","name":"Ronth","originalName":"റോന്ത്‌","releaseYear":2025,"runTime":120,"director":{"/director/shahi-kabir/":"Shahi Kabir"},"genre":["Drama","Crime"],"image":"https://a.ltrbxd.com/resized/film-poster/1/2/3/3/4/4/4/1233444-ronth-0-230-0-345-crop.jpg?v=56b3792ec6","releaseDate":"2025-06-13","half":32,"one":91,"one_half":100,"two":446,"two_half":934,"three":2771,"three_half":3429,"four":3173,"four_half":530,"five":398,"average":3.42,"total":11904,"_count":11904,"count":"12T","_rating":3.42,"rating":"3.4","dominant":{"r":24,"g":24,"b":24},"bg":"#181818","fg":"white"}]'>
+  <div class="flex">
+    <div class="flex" id="screenshot">
+      <template x-for="(v, i) in movies">
+        <div class="image" :class="i?'ml-1':''">
+          <img :src="v.image" />
+          <template x-if="v.rating">
+            <div class="overlay flex flex-col justify-end" :style="{backgroundColor:v.bg,color:v.fg}">
+              <div class="oswald flex flex-row items-end m-1 text-xs tracking-tighter"><span class="text-6xl"
+                  style="letter-spacing: -0.075em; margin-right: 2px;" x-text="v.rating"></span>&nbsp;★ from&nbsp;<span x-text="v.count"></span>&nbsp;ratings</div>
+            </div>
+          </template>
+        </div>
+      </template>
+    </div>
+  </div>
+</body>
+
+</html>

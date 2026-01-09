@@ -1,0 +1,4501 @@
+[
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "the-rajasaab",
+    "name": "The Rajasaab",
+    "originalName": "ది రాజాసాబ్",
+    "releaseYear": 2026,
+    "runTime": 189,
+    "director": {
+      "/director/maruthi-dasari/": "Maruthi Dasari"
+    },
+    "genre": [
+      "Fantasy",
+      "Comedy",
+      "Horror"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/2/1/6/6/5/921665-the-raja-saab-0-230-0-345-crop.jpg?v=1ea9b665b7",
+    "releaseDate": "2026-01-08",
+    "half": 56,
+    "one": 84,
+    "one_half": 87,
+    "two": 155,
+    "two_half": 97,
+    "three": 59,
+    "three_half": 16,
+    "four": 14,
+    "four_half": 3,
+    "five": 6
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "sarvam-maya",
+    "name": "Sarvam Maya",
+    "originalName": "സർവം മായ",
+    "releaseYear": 2025,
+    "runTime": 147,
+    "director": {
+      "/director/akhil-sathyan/": "Akhil Sathyan"
+    },
+    "genre": [
+      "Comedy",
+      "Horror"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/5/0/3/6/1/1350361-sarvam-maya-0-230-0-345-crop.jpg?v=df1750ead2",
+    "releaseDate": "2025-12-25",
+    "three": 2119,
+    "four": 2944,
+    "four_half": 668,
+    "three_half": 2710,
+    "five": 820,
+    "average": 3.41,
+    "total": 10370,
+    "one": 45,
+    "one_half": 68,
+    "two": 297,
+    "two_half": 678,
+    "half": 21
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "vrusshabha",
+    "name": "Vrusshabha",
+    "releaseYear": 2025,
+    "runTime": 124,
+    "director": {
+      "/director/nanda-kishore-4/": "Nanda Kishore"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/7/6/6/7/1037667-vrushabha-0-230-0-345-crop.jpg?v=f48551b5e3",
+    "releaseDate": "2025-12-25",
+    "half": 54,
+    "two": 15,
+    "one": 30,
+    "one_half": 21,
+    "three": 4,
+    "four": 1,
+    "five": 2,
+    "two_half": 3,
+    "four_half": 1,
+    "three_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "haal",
+    "name": "Haal",
+    "originalName": "ഹാൽ",
+    "releaseYear": 2025,
+    "runTime": 129,
+    "director": {
+      "/director/prasanth-vijayakumar/": "Prasanth Vijayakumar"
+    },
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/6/9/2/0/1156920-haal-0-230-0-345-crop.jpg?v=1350bcefb0",
+    "releaseDate": "2025-12-25",
+    "one_half": 18,
+    "two": 28,
+    "two_half": 19,
+    "half": 10,
+    "three": 14,
+    "three_half": 4,
+    "one": 13,
+    "four": 3,
+    "five": 2,
+    "four_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "avatar-fire-and-ash",
+    "name": "Avatar: Fire and Ash",
+    "releaseYear": 2025,
+    "runTime": 197,
+    "director": {
+      "/director/james-cameron/": "James Cameron"
+    },
+    "genre": [
+      "Adventure",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/0/0/0/7/70007-avatar-fire-and-ash-0-230-0-345-crop.jpg?v=5d2f8b35b1",
+    "releaseDate": "2025-12-19",
+    "average": 3.59,
+    "total": 904045,
+    "half": 3005,
+    "one": 6510,
+    "one_half": 7826,
+    "two": 32246,
+    "two_half": 50801,
+    "three": 149565,
+    "three_half": 185877,
+    "four": 246444,
+    "four_half": 94763,
+    "five": 127008
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "bha-bha-ba",
+    "name": "Bha. Bha. Ba.",
+    "originalName": "ഭ. ഭ. ബ.",
+    "releaseYear": 2025,
+    "runTime": 152,
+    "director": {
+      "/director/dhananjay-shankar/": "Dhananjay Shankar"
+    },
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/2/4/1/4/1082414-bha-bha-ba-0-230-0-345-crop.jpg?v=bd01f6645c",
+    "releaseDate": "2025-12-18",
+    "half": 601,
+    "one": 314,
+    "one_half": 257,
+    "two": 465,
+    "two_half": 470,
+    "three": 581,
+    "three_half": 293,
+    "four": 220,
+    "four_half": 39,
+    "five": 49,
+    "genre": [
+      "Comedy",
+      "Action"
+    ],
+    "average": 2.57,
+    "total": 3289
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "summer-in-bethlehem",
+    "name": "Summer in Bethlehem",
+    "originalName": "സമ്മര്‍ ഇന്‍ ബെത്ലഹേം",
+    "releaseYear": 1998,
+    "runTime": 155,
+    "director": {
+      "/director/sibi-malayil/": "Sibi Malayil"
+    },
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/2/0/5/1/1/1/205111-summer-in-bethlehem-0-230-0-345-crop.jpg?v=2b810bf0be",
+    "releaseDate": "1998-07-04",
+    "average": 3.58,
+    "total": 2104,
+    "half": 2,
+    "one": 3,
+    "one_half": 8,
+    "two": 45,
+    "two_half": 75,
+    "three": 340,
+    "three_half": 546,
+    "four": 730,
+    "four_half": 151,
+    "five": 204
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "adinaasam-vellapokkam",
+    "name": "Adinaasam Vellapokkam",
+    "originalName": "അടിനാസം വെള്ളപ്പൊക്കം",
+    "releaseYear": 2025,
+    "runTime": 126,
+    "director": {
+      "/director/a-j-varghese/": "A J Varghese"
+    },
+    "genre": [
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/4/6/3/5/7/6/1463576-adinaasam-vellapokkam-0-230-0-345-crop.jpg?v=d96d5a9273",
+    "releaseDate": "2025-12-12",
+    "half": 5,
+    "one": 3,
+    "two": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "kalamkaval",
+    "name": "Kalamkaval",
+    "originalName": "കളങ്കാവൽ",
+    "releaseYear": 2025,
+    "runTime": 144,
+    "director": {
+      "/director/jithin-k-jose/": "Jithin K Jose"
+    },
+    "genre": [
+      "Crime",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/3/8/8/4/7/1138847-kalamkaval-0-230-0-345-crop.jpg?v=1d8a6c665e",
+    "releaseDate": "2025-12-05",
+    "two_half": 745,
+    "three": 2532,
+    "four": 1822,
+    "half": 7,
+    "one": 53,
+    "two": 369,
+    "three_half": 2643,
+    "four_half": 321,
+    "five": 253,
+    "one_half": 67,
+    "average": 3.33,
+    "total": 8812
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "pongala",
+    "name": "Pongala",
+    "originalName": "പൊങ്കാല",
+    "releaseYear": 2025,
+    "runTime": 158,
+    "director": {
+      "/director/a-b-binil/": "A B Binil"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/0/8/2/5/6/1308256-pongala-0-230-0-345-crop.jpg?v=9ff4cf9902",
+    "releaseDate": "2025-12-05",
+    "half": 5,
+    "one_half": 5,
+    "one": 6,
+    "two": 3,
+    "two_half": 2,
+    "four_half": 1,
+    "three": 1,
+    "three_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "dheeram",
+    "name": "Dheeram",
+    "originalName": "ധീരം",
+    "releaseYear": 2025,
+    "runTime": 151,
+    "director": {
+      "/director/jithin-suresh-t/": "Jithin Suresh T"
+    },
+    "genre": [
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/4/6/5/7/6/1246576-dheeram-0-230-0-345-crop.jpg?v=0a5795eae2",
+    "releaseDate": "2025-12-05",
+    "half": 10,
+    "one_half": 10,
+    "two_half": 15,
+    "three": 23,
+    "four": 2,
+    "two": 17,
+    "one": 8,
+    "three_half": 3,
+    "five": 2
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "dhurandhar",
+    "name": "Dhurandhar",
+    "originalName": "धुरंधर",
+    "releaseYear": 2025,
+    "runTime": 214,
+    "director": {
+      "/director/aditya-dhar/": "Aditya Dhar"
+    },
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/4/5/8/2/1174582-dhurandhar-0-230-0-345-crop.jpg?v=179b5169d5",
+    "releaseDate": "2025-12-05",
+    "half": 309,
+    "one": 315,
+    "two": 957,
+    "two_half": 1385,
+    "three": 4510,
+    "three_half": 7693,
+    "four": 15285,
+    "four_half": 6802,
+    "five": 7120,
+    "one_half": 313,
+    "average": 3.66,
+    "total": 44689
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:30+05:30",
+    "ltrbxd_slug": "tere-ishk-mein",
+    "name": "Tere Ishk Mein",
+    "originalName": "तेरे इश्क़ में",
+    "releaseYear": 2025,
+    "runTime": 167,
+    "director": {
+      "/director/aanand-l-rai/": "Aanand L. Rai"
+    },
+    "genre": [
+      "Drama",
+      "Romance",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/0/0/6/8/1030068-tere-ishk-mein-0-230-0-345-crop.jpg?v=94b324f3cf",
+    "releaseDate": "2025-11-28",
+    "half": 202,
+    "one": 319,
+    "one_half": 300,
+    "two": 742,
+    "two_half": 857,
+    "three": 1341,
+    "three_half": 929,
+    "four": 694,
+    "four_half": 158,
+    "five": 193,
+    "average": 2.82,
+    "total": 5735
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:30+05:30",
+    "ltrbxd_slug": "vilaayath-budha",
+    "name": "Vilaayath Budha",
+    "originalName": "വിലായത്ത് ബുദ്ധ",
+    "releaseYear": 2025,
+    "runTime": 176,
+    "director": {
+      "/director/jayan-nambiar/": "Jayan Nambiar"
+    },
+    "genre": [
+      "Crime",
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/7/8/9/1/2/778912-vilaayath-budha-0-230-0-345-crop.jpg?v=33e8f2271d",
+    "releaseDate": "2025-11-21",
+    "one": 76,
+    "two_half": 116,
+    "three": 86,
+    "three_half": 22,
+    "five": 4,
+    "one_half": 100,
+    "two": 171,
+    "four": 8,
+    "half": 29,
+    "four_half": 2,
+    "average": 2.84,
+    "total": 614
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:30+05:30",
+    "ltrbxd_slug": "eko-2025",
+    "name": "Ekō",
+    "originalName": "എക്കോ",
+    "releaseYear": 2025,
+    "runTime": 126,
+    "director": {
+      "/director/dinjith-ayyathan/": "Dinjith Ayyathan"
+    },
+    "genre": [
+      "Mystery",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/6/5/0/3/6/965036-eko-2025-0-230-0-345-crop.jpg?v=5cd1d62f29",
+    "releaseDate": "2025-11-21",
+    "two_half": 537,
+    "three": 2116,
+    "three_half": 3827,
+    "four": 7575,
+    "four_half": 2912,
+    "two": 264,
+    "five": 2556,
+    "one": 46,
+    "one_half": 46,
+    "half": 16,
+    "average": 3.79,
+    "total": 19895
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:30+05:30",
+    "ltrbxd_slug": "kaantha",
+    "name": "Kaantha",
+    "originalName": "காந்தா",
+    "releaseYear": 2025,
+    "runTime": 163,
+    "director": {
+      "/director/selvamani-selvaraj/": "Selvamani Selvaraj"
+    },
+    "genre": [
+      "History",
+      "Crime",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/3/4/8/5/6/1134856-kaantha-0-230-0-345-crop.jpg?v=f214f42448",
+    "releaseDate": "2025-11-13",
+    "one": 105,
+    "one_half": 190,
+    "two": 877,
+    "two_half": 1640,
+    "three": 4187,
+    "three_half": 4884,
+    "four": 4873,
+    "four_half": 1128,
+    "five": 989,
+    "half": 43,
+    "average": 3.35,
+    "total": 18916
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:30+05:30",
+    "ltrbxd_slug": "athi-bheekara-kaamukan",
+    "name": "Athi Bheekara Kaamukan",
+    "originalName": "അതി ഭീകര കാമുകൻ",
+    "releaseYear": 2025,
+    "runTime": 127,
+    "director": {
+      "/director/cc-nithin/": "C.C. Nithin",
+      "/director/gautham-thaniyil/": "Gautham Thaniyil"
+    },
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/5/8/5/4/7/1358547-athibheekara-kaamukan-0-230-0-345-crop.jpg?v=6e9b6be109",
+    "releaseDate": "2025-11-14",
+    "half": 108,
+    "one": 91,
+    "one_half": 57,
+    "two": 57,
+    "two_half": 27,
+    "three": 28,
+    "three_half": 7,
+    "four": 4,
+    "average": 2.61,
+    "total": 382,
+    "four_half": 2,
+    "five": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "innocent-2025",
+    "name": "Innocent",
+    "originalName": "ഇന്നസെന്റ്",
+    "releaseYear": 2025,
+    "runTime": 124,
+    "director": {
+      "/director/satheesh-thanvi/": "Satheesh Thanvi"
+    },
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/7/5/9/4/1067594-innocent-1-0-230-0-345-crop.jpg?v=7dd1cf2b76",
+    "releaseDate": "2025-11-07",
+    "one": 57,
+    "two": 75,
+    "two_half": 38,
+    "three": 26,
+    "half": 68,
+    "one_half": 50,
+    "three_half": 6,
+    "four": 8,
+    "four_half": 1,
+    "five": 2,
+    "average": 2.68,
+    "total": 331
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "predator-badlands",
+    "name": "Predator: Badlands",
+    "releaseYear": 2025,
+    "runTime": 107,
+    "director": {
+      "/director/dan-trachtenberg/": "Dan Trachtenberg"
+    },
+    "genre": [
+      "Science Fiction",
+      "Action",
+      "Adventure"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/5/8/0/9/1125809-predator-badlands-0-230-0-345-crop.jpg?v=a0e5686bef",
+    "releaseDate": "2025-11-07",
+    "average": 3.53,
+    "total": 296635,
+    "half": 829,
+    "one": 1934,
+    "one_half": 2394,
+    "two": 8252,
+    "two_half": 14780,
+    "three": 49821,
+    "three_half": 82643,
+    "four": 92894,
+    "four_half": 23470,
+    "five": 19618
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "dies-irae-2025-1",
+    "name": "Diés Iraé",
+    "originalName": "ഡീയസ് ഈറേ",
+    "releaseYear": 2025,
+    "runTime": 113,
+    "director": {
+      "/director/rahul-sadasivan/": "Rahul Sadasivan"
+    },
+    "genre": [
+      "Thriller",
+      "Horror"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/8/0/8/8/5/1280885-dies-irae-2025-1-0-230-0-345-crop.jpg?v=7d21a39bc9",
+    "releaseDate": "2025-10-30",
+    "half": 96,
+    "one": 210,
+    "one_half": 283,
+    "two": 1165,
+    "two_half": 2231,
+    "three": 6423,
+    "three_half": 6360,
+    "four": 4853,
+    "four_half": 820,
+    "five": 684,
+    "average": 3.2,
+    "total": 23125
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:29+05:30",
+    "ltrbxd_slug": "bahubali-the-epic",
+    "name": "Bāhubali: The Epic",
+    "originalName": "బాహుబలి: ది ఎపిక్",
+    "releaseYear": 2025,
+    "runTime": 224,
+    "director": {
+      "/director/s-s-rajamouli-1/": "S. S. Rajamouli"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/8/7/5/5/5/1387555-bahubali-the-epic-0-230-0-345-crop.jpg?v=58b24e0b40",
+    "releaseDate": "2025-10-31",
+    "half": 22,
+    "one": 18,
+    "one_half": 9,
+    "two": 55,
+    "two_half": 88,
+    "three": 383,
+    "three_half": 621,
+    "four": 2008,
+    "four_half": 1298,
+    "five": 3064,
+    "average": 4.09,
+    "total": 7566
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "nellikkampoyil-night-riders",
+    "name": "Nellikkampoyil Night Riders",
+    "originalName": "നെല്ലിക്കംപൊയിൽ നൈറ്റ് റൈഡേഴ്സ്",
+    "releaseYear": 2025,
+    "runTime": 122,
+    "director": {
+      "/director/noufal-abdulla/": "Noufal Abdulla"
+    },
+    "genre": [
+      "Comedy",
+      "Horror"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/0/5/5/1283055-nellikkampoyil-night-riders-0-230-0-345-crop.jpg?v=5532e580d9",
+    "releaseDate": "2025-10-24",
+    "half": 21,
+    "one": 35,
+    "one_half": 64,
+    "two": 133,
+    "two_half": 178,
+    "three": 185,
+    "three_half": 42,
+    "four_half": 2,
+    "four": 7,
+    "five": 1,
+    "average": 2.98,
+    "total": 668
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "dude-2025",
+    "name": "Dude",
+    "originalName": "டியூட்",
+    "releaseYear": 2025,
+    "runTime": 140,
+    "director": {
+      "/director/keerthiswaran/": "Keerthiswaran"
+    },
+    "genre": [
+      "Romance",
+      "Drama",
+      "Comedy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/0/1/8/9/0/1201890-dude-2025-0-230-0-345-crop.jpg?v=53a3796a7a",
+    "releaseDate": "2025-10-17",
+    "half": 1158,
+    "one": 1692,
+    "one_half": 1673,
+    "two": 4399,
+    "two_half": 5486,
+    "three": 8280,
+    "three_half": 4840,
+    "four": 3016,
+    "four_half": 529,
+    "five": 616,
+    "average": 2.6,
+    "total": 31689
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "paathirathri",
+    "name": "Paathirathri",
+    "originalName": "പാതിരാത്രി",
+    "releaseYear": 2025,
+    "runTime": 124,
+    "director": {
+      "/director/ratheena/": "Ratheena"
+    },
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/4/8/9/4/1184894-paathirathri-0-230-0-345-crop.jpg?v=5b943e66f5",
+    "releaseDate": "2025-10-17",
+    "one": 22,
+    "one_half": 21,
+    "two": 49,
+    "two_half": 32,
+    "three": 32,
+    "half": 6,
+    "three_half": 6,
+    "four": 4,
+    "four_half": 1,
+    "five": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "bison-kaalamaadan",
+    "name": "Bison Kaalamaadan",
+    "originalName": "பைசன் காளமாடன்",
+    "releaseYear": 2025,
+    "runTime": 169,
+    "director": {
+      "/director/mari-selvaraj/": "Mari Selvaraj"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/2/0/2/1/1142021-bison-kaalamaadan-0-230-0-345-crop.jpg?v=26e5022e7d",
+    "releaseDate": "2025-10-17",
+    "half": 17,
+    "one": 48,
+    "one_half": 65,
+    "two": 301,
+    "two_half": 689,
+    "three": 2563,
+    "three_half": 4419,
+    "four": 8442,
+    "four_half": 3685,
+    "five": 3377,
+    "average": 3.8,
+    "total": 23606
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "the-pet-detective",
+    "name": "The Pet Detective",
+    "originalName": "ദി പെറ്റ് ഡിറ്റക്ടീവ്‌",
+    "releaseYear": 2025,
+    "runTime": 116,
+    "director": {
+      "/director/praneesh-vijayan/": "Praneesh Vijayan"
+    },
+    "genre": [
+      "Comedy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/4/6/5/5/1154655-the-pet-detective-0-230-0-345-crop.jpg?v=064a31c337",
+    "releaseDate": "2025-10-16",
+    "one": 237,
+    "one_half": 324,
+    "two": 782,
+    "two_half": 894,
+    "three": 1188,
+    "three_half": 499,
+    "four": 273,
+    "four_half": 23,
+    "five": 43,
+    "half": 79,
+    "average": 2.85,
+    "total": 4342
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "ravanaprabhu",
+    "name": "Ravanaprabhu",
+    "originalName": "രാവണപ്രഭു",
+    "releaseYear": 2001,
+    "runTime": 161,
+    "director": {
+      "/director/ranjith-2/": "Ranjith"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/6/8/3/9/9/168399-ravanaprabhu-0-230-0-345-crop.jpg?v=740c411770",
+    "releaseDate": "2001-08-31",
+    "average": 3.48,
+    "total": 2715,
+    "half": 12,
+    "one": 35,
+    "one_half": 19,
+    "two": 76,
+    "two_half": 141,
+    "three": 589,
+    "three_half": 577,
+    "four": 792,
+    "four_half": 169,
+    "five": 305
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "kantara-chapter-1",
+    "name": "Kantara: Chapter 1",
+    "originalName": "ಕಾಂತಾರ: ಅಧ್ಯಾಯ - ೧",
+    "releaseYear": 2025,
+    "runTime": 167,
+    "director": {
+      "/director/rishab-shetty/": "Rishab Shetty"
+    },
+    "genre": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/7/6/8/2/5/976825-kantara-a-legend-chapter-1-0-230-0-345-crop.jpg?v=1711790b23",
+    "releaseDate": "2025-10-02",
+    "half": 153,
+    "one": 312,
+    "one_half": 387,
+    "two": 1403,
+    "two_half": 2444,
+    "three": 6034,
+    "three_half": 7165,
+    "four": 9112,
+    "four_half": 3064,
+    "five": 3325,
+    "average": 3.46,
+    "total": 33399
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "idli-kadai",
+    "name": "Idli Kadai",
+    "originalName": "இட்லி கடை",
+    "releaseYear": 2025,
+    "runTime": 147,
+    "director": {
+      "/director/dhanush/": "Dhanush"
+    },
+    "genre": [
+      "Drama",
+      "Comedy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/0/4/4/3/7/1204437-idly-kadai-0-230-0-345-crop.jpg?v=8882fee36b",
+    "releaseDate": "2025-10-01",
+    "half": 248,
+    "one": 607,
+    "one_half": 773,
+    "two": 2083,
+    "two_half": 2876,
+    "three": 4759,
+    "three_half": 3208,
+    "four": 2571,
+    "four_half": 522,
+    "five": 719,
+    "average": 2.83,
+    "total": 18366
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "balti",
+    "name": "Balti",
+    "originalName": "ബൾട്ടി",
+    "releaseYear": 2025,
+    "runTime": 151,
+    "director": {
+      "/director/unni-sivalingam/": "Unni Sivalingam"
+    },
+    "genre": [
+      "Romance",
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/6/4/9/8/3/964983-balti-0-230-0-345-crop.jpg?v=aa5bd83de5",
+    "releaseDate": "2025-09-26",
+    "half": 14,
+    "one": 41,
+    "one_half": 53,
+    "two": 208,
+    "two_half": 302,
+    "three": 494,
+    "three_half": 289,
+    "four": 113,
+    "four_half": 17,
+    "five": 21,
+    "average": 3.14,
+    "total": 1552
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "karam-2025",
+    "name": "Karam",
+    "originalName": "കരം",
+    "releaseYear": 2025,
+    "runTime": 128,
+    "director": {
+      "/director/vineeth-sreenivasan/": "Vineeth Sreenivasan"
+    },
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/3/3/1/1/1183311-karam-2025-0-230-0-345-crop.jpg?v=b23fa2a721",
+    "releaseDate": "2025-09-25",
+    "half": 227,
+    "one": 304,
+    "one_half": 235,
+    "two": 339,
+    "two_half": 205,
+    "three": 147,
+    "three_half": 30,
+    "four": 15,
+    "five": 5,
+    "four_half": 2,
+    "average": 2.6,
+    "total": 1509
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "mirage-2025-4",
+    "name": "Mirage",
+    "originalName": "മിറാഷ്",
+    "releaseYear": 2025,
+    "runTime": 150,
+    "director": {
+      "/director/jeethu-joseph/": "Jeethu Joseph",
+      "/director/ian-clay-1/": "Ian Clay"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/4/1/1/6/7/5/1411675-mirage-8-0-230-0-345-crop.jpg?v=6e86652a9c",
+    "releaseDate": "2025-09-19",
+    "half": 188,
+    "one": 1,
+    "one_half": 392,
+    "two": 1,
+    "two_half": 2,
+    "three": 2,
+    "three_half": 199,
+    "four": 124,
+    "four_half": 21,
+    "five": 37,
+    "average": 2.67,
+    "total": 3232
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "demon-slayer-kimetsu-no-yaiba-infinity-castle",
+    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "originalName": "劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来",
+    "releaseYear": 2025,
+    "runTime": 155,
+    "director": {
+      "/director/haruo-sotozaki/": "Haruo Sotozaki"
+    },
+    "genre": [
+      "Action",
+      "Fantasy",
+      "Animation"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/9/2/2/9/0/1192290-demon-slayer-kimetsu-no-yaiba-infinity-castle-0-230-0-345-crop.jpg?v=186ff42e55",
+    "releaseDate": "2025-09-12",
+    "average": 4.04,
+    "total": 372434,
+    "half": 792,
+    "one": 1385,
+    "one_half": 1393,
+    "two": 5461,
+    "two_half": 9020,
+    "three": 30946,
+    "three_half": 48636,
+    "four": 105705,
+    "four_half": 60598,
+    "five": 108498
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "madharaasi",
+    "name": "Madharaasi",
+    "originalName": "மதராஸி",
+    "releaseYear": 2025,
+    "runTime": 168,
+    "director": {
+      "/director/ar-murugadoss-1/": "A.R. Murugadoss"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Romance"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/9/3/8/8/1179388-madharaasi-0-230-0-345-crop.jpg?v=84af1db64a",
+    "releaseDate": "2025-09-05",
+    "average": 2.92,
+    "total": 22965,
+    "half": 185,
+    "one": 458,
+    "one_half": 699,
+    "two": 2188,
+    "two_half": 3309,
+    "three": 6341,
+    "three_half": 5118,
+    "four": 3481,
+    "four_half": 625,
+    "five": 561
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "baaghi-4",
+    "name": "Baaghi 4",
+    "originalName": "बाघी ४",
+    "releaseYear": 2025,
+    "runTime": 156,
+    "director": {
+      "/director/a-harsha-1/": "A. Harsha"
+    },
+    "genre": [
+      "Romance",
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/6/7/9/4/6/5/679465-baaghi-4-0-230-0-345-crop.jpg?v=4e125ad761",
+    "releaseDate": "2025-09-05",
+    "half": 765,
+    "one": 372,
+    "one_half": 213,
+    "two": 199,
+    "two_half": 101,
+    "three": 79,
+    "three_half": 39,
+    "four": 19,
+    "four_half": 10,
+    "five": 35,
+    "average": 2.02,
+    "total": 1832
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "odum-kuthira-chadum-kuthira",
+    "name": "Odum Kuthira Chadum Kuthira",
+    "originalName": "ഓടും കുതിര ചാടും കുതിര",
+    "releaseYear": 2025,
+    "runTime": 153,
+    "director": {
+      "/director/althaf-salim/": "Althaf Salim"
+    },
+    "genre": [
+      "Drama",
+      "Comedy",
+      "Romance"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/5/0/5/2/6/850526-odum-kuthira-chadum-kuthira-0-230-0-345-crop.jpg?v=708644c9da",
+    "releaseDate": "2025-08-29",
+    "half": 216,
+    "one": 459,
+    "one_half": 544,
+    "two": 1528,
+    "two_half": 1670,
+    "three": 2769,
+    "three_half": 1604,
+    "four": 1096,
+    "five": 221,
+    "four_half": 144,
+    "average": 2.76,
+    "total": 10251
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "maine-pyar-kiya-2025",
+    "name": "Maine Pyar Kiya",
+    "originalName": "മൈനേ പ്യാർ കിയ",
+    "releaseYear": 2025,
+    "runTime": 147,
+    "director": {
+      "/director/faizal-faziludeen/": "Faizal Faziludeen"
+    },
+    "genre": [
+      "Drama",
+      "Comedy",
+      "Romance",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/9/2/1/3/4/1192134-maine-pyar-kiya-1-0-230-0-345-crop.jpg?v=d99c9cafe5",
+    "releaseDate": "2025-08-29",
+    "three": 93,
+    "half": 161,
+    "one": 200,
+    "one_half": 140,
+    "two": 180,
+    "two_half": 110,
+    "four": 12,
+    "three_half": 32,
+    "average": 2.63,
+    "total": 931,
+    "five": 2,
+    "four_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "ltrbxd_slug": "hridayapoorvam",
+    "name": "Hridayapoorvam",
+    "originalName": "ഹൃദയപൂര്‍വ്വം",
+    "releaseYear": 2025,
+    "runTime": 151,
+    "director": {
+      "/director/sathyan-anthikad/": "Sathyan Anthikad"
+    },
+    "genre": [
+      "Family",
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/9/5/9/6/9/1195969-hridayapoorvam-0-230-0-345-crop.jpg?v=19676521a8",
+    "releaseDate": "2025-08-28",
+    "two": 1111,
+    "two_half": 1902,
+    "three": 4590,
+    "three_half": 3079,
+    "four": 1868,
+    "four_half": 266,
+    "five": 288,
+    "one_half": 270,
+    "half": 73,
+    "one": 221,
+    "average": 3.01,
+    "total": 13668
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "lokah-chapter-one-chandra",
+    "name": "Lokah: Chapter One - Chandra",
+    "originalName": "ലോകഃ  Chapter One - ചന്ദ്ര",
+    "releaseYear": 2025,
+    "runTime": 150,
+    "director": {
+      "/director/dominic-arun-1/": "Dominic Arun"
+    },
+    "genre": [
+      "Fantasy",
+      "Adventure",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/3/3/2/4/1173324-lokah-chapter-one-chandra-0-230-0-345-crop.jpg?v=2a812f793d",
+    "releaseDate": "2025-08-28",
+    "half": 66,
+    "five": 5157,
+    "two": 847,
+    "three": 6997,
+    "three_half": 11064,
+    "four": 16453,
+    "four_half": 5304,
+    "one_half": 206,
+    "two_half": 1875,
+    "one": 156,
+    "average": 3.68,
+    "total": 48125
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "thalavara",
+    "name": "Thalavara",
+    "originalName": "തലവര",
+    "releaseYear": 2025,
+    "runTime": 121,
+    "director": {
+      "/director/akhil-anilkumar/": "Akhil Anilkumar"
+    },
+    "genre": [
+      "Romance",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/0/9/1/1182091-thalavara-0-230-0-345-crop.jpg?v=7786dd15fe",
+    "releaseDate": "2025-08-22",
+    "two": 229,
+    "two_half": 505,
+    "three": 1694,
+    "three_half": 1469,
+    "four": 1026,
+    "five": 233,
+    "one_half": 42,
+    "four_half": 177,
+    "average": 3.28,
+    "total": 5414,
+    "half": 12,
+    "one": 27
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "coolie-2025",
+    "name": "Coolie",
+    "originalName": "கூலி",
+    "releaseYear": 2025,
+    "runTime": 170,
+    "director": {
+      "/director/lokesh-kanagaraj/": "Lokesh Kanagaraj"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/4/0/1/6/0/1040160-coolie-2025-0-230-0-345-crop.jpg?v=8f81628fd7",
+    "releaseDate": "2025-08-14",
+    "average": 2.5,
+    "total": 44438,
+    "half": 860,
+    "one": 1917,
+    "one_half": 2550,
+    "two": 7920,
+    "two_half": 9745,
+    "three": 11831,
+    "three_half": 5344,
+    "four": 2988,
+    "four_half": 463,
+    "five": 820
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "war-2",
+    "name": "War 2",
+    "originalName": "वॉर 2",
+    "releaseYear": 2025,
+    "runTime": 173,
+    "director": {
+      "/director/ayan-mukerji/": "Ayan Mukerji"
+    },
+    "genre": [
+      "Thriller",
+      "Action",
+      "Adventure"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/9/9/5/2/5/999525-war-2-0-230-0-345-crop.jpg?v=3201742a2b",
+    "releaseDate": "2025-08-14",
+    "half": 1205,
+    "one": 1804,
+    "one_half": 1893,
+    "two": 3532,
+    "two_half": 2801,
+    "three": 2316,
+    "three_half": 895,
+    "four": 578,
+    "four_half": 92,
+    "five": 211,
+    "average": 2.26,
+    "total": 15327
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "sahasam-2025",
+    "name": "Sahasam",
+    "originalName": "സാഹസം",
+    "releaseYear": 2025,
+    "runTime": 146,
+    "director": {
+      "/director/bibin-krishna/": "Bibin Krishna"
+    },
+    "genre": [
+      "Comedy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/8/7/8/5/1068785-sahasam-2025-0-230-0-345-crop.jpg?v=11f72c2415",
+    "releaseDate": "2025-08-08",
+    "half": 64,
+    "one": 122,
+    "one_half": 144,
+    "two": 351,
+    "two_half": 380,
+    "three": 344,
+    "three_half": 125,
+    "four": 42,
+    "five": 10,
+    "average": 2.91,
+    "total": 1586,
+    "four_half": 4
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "sumathi-valavu",
+    "name": "Sumathi Valavu",
+    "originalName": "സുമതി വളവ്",
+    "releaseYear": 2025,
+    "runTime": 141,
+    "director": {
+      "/director/vishnu-sasi-shankar/": "Vishnu Sasi Shankar"
+    },
+    "genre": [
+      "Drama",
+      "Horror",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/8/9/3/6/1178936-sumathi-valavu-0-230-0-345-crop.jpg?v=7cefa6c356",
+    "releaseDate": "2025-08-01",
+    "half": 261,
+    "one": 447,
+    "one_half": 445,
+    "two": 884,
+    "two_half": 760,
+    "three": 764,
+    "three_half": 191,
+    "four": 120,
+    "five": 23,
+    "average": 2.58,
+    "total": 3908,
+    "four_half": 13
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "kingdom-2025",
+    "name": "Kingdom",
+    "originalName": "కింగ్డమ్‌",
+    "releaseYear": 2025,
+    "runTime": 160,
+    "director": {
+      "/director/gowtam-tinnanuri/": "Gowtam Tinnanuri"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/1/3/9/5/6/1013956-kingdom-2025-0-230-0-345-crop.jpg?v=bf1fe6b1ef",
+    "releaseDate": "2025-07-31",
+    "half": 203,
+    "one": 487,
+    "one_half": 750,
+    "two": 2651,
+    "two_half": 3758,
+    "three": 4348,
+    "three_half": 1695,
+    "four": 673,
+    "four_half": 78,
+    "five": 111,
+    "average": 2.6,
+    "total": 14754
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "the-fantastic-four-first-steps",
+    "name": "The Fantastic Four: First Steps",
+    "releaseYear": 2025,
+    "runTime": 115,
+    "director": {
+      "/director/matt-shakman-1/": "Matt Shakman"
+    },
+    "genre": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/5/4/3/9/6/7/543967-the-fantastic-four-first-steps-0-230-0-345-crop.jpg?v=ab7c919b04",
+    "releaseDate": "2025-07-25",
+    "average": 3.37,
+    "total": 1810543,
+    "half": 5952,
+    "one": 15858,
+    "one_half": 18951,
+    "two": 81248,
+    "two_half": 131738,
+    "three": 389289,
+    "three_half": 434069,
+    "four": 481478,
+    "four_half": 123471,
+    "five": 128489
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "maareesan",
+    "name": "Maareesan",
+    "originalName": "மாரீசன்",
+    "releaseYear": 2025,
+    "runTime": 152,
+    "director": {
+      "/director/sudheesh-shankar/": "Sudheesh Shankar"
+    },
+    "genre": [
+      "Drama",
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/2/1/2/2/6/921226-maareesan-0-230-0-345-crop.jpg?v=32ca620935",
+    "releaseDate": "2025-07-25",
+    "half": 36,
+    "one": 117,
+    "one_half": 169,
+    "two": 832,
+    "two_half": 1985,
+    "three": 5766,
+    "three_half": 5599,
+    "four": 4040,
+    "four_half": 698,
+    "five": 671,
+    "average": 3.27,
+    "total": 19913
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "ltrbxd_slug": "thalaivan-thalaivii",
+    "name": "Thalaivan Thalaivii",
+    "originalName": "தலைவன் தலைவி",
+    "releaseYear": 2025,
+    "runTime": 140,
+    "director": {
+      "/director/pandiraj/": "Pandiraj"
+    },
+    "genre": [
+      "Romance",
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/3/1/2/9/8/4/1312984-thalaivan-thalaivii-0-230-0-345-crop.jpg?v=a774251caf",
+    "releaseDate": "2025-07-25",
+    "half": 356,
+    "one": 623,
+    "one_half": 718,
+    "two": 1753,
+    "two_half": 2021,
+    "three": 2658,
+    "three_half": 1238,
+    "four": 763,
+    "four_half": 115,
+    "five": 170,
+    "average": 2.52,
+    "total": 10415
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "apoorva-puthranmar",
+    "name": "Apoorva Puthranmar",
+    "originalName": "അപൂർവ പുത്രന്മാർ",
+    "releaseYear": 2025,
+    "runTime": 140,
+    "director": {
+      "/director/rejith-rl/": "Rejith RL",
+      "/director/sree-jith-1/": "Sree Jith",
+      "/director/sajith-s/": "Sajith S"
+    },
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/2/2/9/6/0/1022960-apoorva-puthranmar-0-230-0-345-crop.jpg?v=f61e7a305c",
+    "releaseDate": "2025-07-11",
+    "two": 24,
+    "two_half": 14,
+    "half": 27,
+    "one": 27,
+    "one_half": 25,
+    "three": 7,
+    "three_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "jsk",
+    "name": "JSK",
+    "originalName": "ജെ‌എസ്‌കെ",
+    "releaseYear": 2025,
+    "runTime": 154,
+    "director": {
+      "/director/pravin-narayanan/": "Pravin Narayanan"
+    },
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/4/2/4/9/6/942496-jsk-janaki-vs-state-of-kerala-0-230-0-345-crop.jpg?v=068d4446f6",
+    "releaseDate": "2025-07-17",
+    "half": 180,
+    "one": 313,
+    "one_half": 305,
+    "two": 406,
+    "two_half": 354,
+    "three": 319,
+    "three_half": 86,
+    "four": 47,
+    "five": 9,
+    "average": 2.58,
+    "total": 2026,
+    "four_half": 7
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "superman-2025",
+    "name": "Superman",
+    "releaseYear": 2025,
+    "runTime": 130,
+    "director": {
+      "/director/james-gunn/": "James Gunn"
+    },
+    "genre": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/5/7/0/5/0/957050-superman-2025-0-230-0-345-crop.jpg?v=54e41a55ff",
+    "releaseDate": "2025-07-11",
+    "average": 3.85,
+    "total": 2681634,
+    "half": 7194,
+    "one": 15693,
+    "one_half": 14249,
+    "two": 58234,
+    "two_half": 84407,
+    "three": 289027,
+    "three_half": 429709,
+    "four": 824617,
+    "four_half": 392638,
+    "five": 565866
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "soothravakyam",
+    "name": "Soothravakyam",
+    "originalName": "സൂത്രവാക്യം",
+    "releaseYear": 2025,
+    "runTime": 108,
+    "director": {
+      "/director/eugien-jose-chirammel/": "Eugien Jose Chirammel"
+    },
+    "genre": [
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/4/2/6/1283426-soothravakyam-0-230-0-345-crop.jpg?v=ca7a428b34",
+    "releaseDate": "2025-07-11",
+    "one_half": 110,
+    "two": 213,
+    "three": 206,
+    "three_half": 67,
+    "half": 27,
+    "one": 91,
+    "two_half": 185,
+    "four_half": 6,
+    "five": 2,
+    "four": 41,
+    "average": 2.88,
+    "total": 948
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "ltrbxd_slug": "jurassic-world-rebirth",
+    "name": "Jurassic World Rebirth",
+    "releaseYear": 2025,
+    "runTime": 134,
+    "director": {
+      "/director/gareth-edwards/": "Gareth Edwards"
+    },
+    "genre": [
+      "Adventure",
+      "Science Fiction",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/1/7/9/2/6/1117926-jurassic-world-rebirth-0-230-0-345-crop.jpg?v=1dbc19cf2f",
+    "releaseDate": "2025-07-04",
+    "average": 2.63,
+    "total": 914739,
+    "half": 14087,
+    "one": 36809,
+    "one_half": 47008,
+    "two": 140826,
+    "two_half": 162206,
+    "three": 250035,
+    "three_half": 129229,
+    "four": 90181,
+    "four_half": 16387,
+    "five": 27971
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "ltrbxd_slug": "dheeran-2025",
+    "name": "Dheeran",
+    "originalName": "ധീരന്",
+    "releaseYear": 2025,
+    "runTime": 137,
+    "director": {
+      "/director/devadath-shaji/": "Devadath Shaji"
+    },
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/7/5/4/5/1187545-dheeran-2025-0-230-0-345-crop.jpg?v=e52f5892d8",
+    "releaseDate": "2025-07-04",
+    "half": 26,
+    "one_half": 138,
+    "two": 409,
+    "two_half": 522,
+    "three": 575,
+    "three_half": 188,
+    "four": 61,
+    "five": 8,
+    "one": 93,
+    "average": 2.99,
+    "total": 2025,
+    "four_half": 5
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "ltrbxd_slug": "f1-the-movie",
+    "name": "F1 The Movie",
+    "releaseYear": 2025,
+    "runTime": 156,
+    "director": {
+      "/director/joseph-kosinski/": "Joseph Kosinski"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/1/7/9/7/7/817977-f1-the-movie-0-230-0-345-crop.jpg?v=f5ae2b99b9",
+    "releaseDate": "2025-06-27",
+    "average": 3.7,
+    "total": 1403055,
+    "half": 3237,
+    "one": 7690,
+    "one_half": 8716,
+    "two": 35808,
+    "two_half": 60051,
+    "three": 202163,
+    "three_half": 290405,
+    "four": 446353,
+    "four_half": 165991,
+    "five": 182641
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "ltrbxd_slug": "kannappa",
+    "name": "Kannappa",
+    "originalName": "కన్నప్ప",
+    "releaseYear": 2025,
+    "runTime": 182,
+    "director": {
+      "/director/mukesh-kumar-singh/": "Mukesh Kumar Singh"
+    },
+    "genre": [
+      "History",
+      "Drama",
+      "Fantasy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/1/5/6/8/7/1115687-kannappa-0-230-0-345-crop.jpg?v=7e468b1b1b",
+    "releaseDate": "2025-06-27",
+    "half": 491,
+    "one": 515,
+    "one_half": 440,
+    "two": 577,
+    "two_half": 420,
+    "three": 271,
+    "three_half": 56,
+    "four": 31,
+    "five": 27,
+    "four_half": 5,
+    "average": 2.4,
+    "total": 2833
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "kuberaa",
+    "name": "Kuberaa",
+    "originalName": "కుబేర",
+    "releaseYear": 2025,
+    "runTime": 185,
+    "director": {
+      "/director/sekhar-kammula/": "Sekhar Kammula"
+    },
+    "genre": [
+      "Thriller",
+      "Drama",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/5/8/3/2/5/1058325-kuberaa-0-230-0-345-crop.jpg?v=e6e94c5b20",
+    "releaseDate": "2025-06-20",
+    "half": 172,
+    "one": 454,
+    "one_half": 623,
+    "two": 1969,
+    "two_half": 3074,
+    "three": 5929,
+    "three_half": 4419,
+    "four": 2930,
+    "four_half": 577,
+    "five": 571,
+    "average": 2.97,
+    "total": 20718
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "united-kingdom-of-kerala",
+    "name": "United Kingdom of Kerala",
+    "originalName": "കേരള യുണൈറ്റഡ് കിംഗ്ഡം",
+    "releaseYear": 2025,
+    "runTime": 131,
+    "director": {
+      "/director/arun-vaiga/": "Arun Vaiga"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/6/6/8/2/7/1266827-united-kingdom-of-kerala-0-230-0-345-crop.jpg?v=e4699cf06e",
+    "releaseDate": "2025-06-20",
+    "half": 71,
+    "one": 73,
+    "one_half": 55,
+    "two": 79,
+    "two_half": 44,
+    "three": 47,
+    "five": 2,
+    "average": 2.69,
+    "total": 383,
+    "three_half": 9,
+    "four": 3
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "sitaare-zameen-par",
+    "name": "Sitaare Zameen Par",
+    "originalName": "सितारे ज़मीन पर",
+    "releaseYear": 2025,
+    "runTime": 155,
+    "director": {
+      "/director/r-s-prasanna/": "R. S. Prasanna"
+    },
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/7/6/3/4/7/1076347-sitaare-zameen-par-0-230-0-345-crop.jpg?v=7ae93b2f0f",
+    "releaseDate": "2025-06-20",
+    "half": 102,
+    "one": 206,
+    "one_half": 230,
+    "two": 740,
+    "two_half": 1403,
+    "three": 4112,
+    "three_half": 4294,
+    "four": 3859,
+    "four_half": 914,
+    "five": 1390,
+    "average": 3.27,
+    "total": 17250
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "ronth",
+    "name": "Ronth",
+    "originalName": "റോന്ത്‌",
+    "releaseYear": 2025,
+    "runTime": 120,
+    "director": {
+      "/director/shahi-kabir/": "Shahi Kabir"
+    },
+    "genre": [
+      "Drama",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/3/3/4/4/4/1233444-ronth-0-230-0-345-crop.jpg?v=56b3792ec6",
+    "releaseDate": "2025-06-13",
+    "half": 32,
+    "one": 91,
+    "one_half": 100,
+    "two": 446,
+    "two_half": 934,
+    "three": 2771,
+    "three_half": 3429,
+    "four": 3173,
+    "four_half": 530,
+    "five": 398,
+    "average": 3.42,
+    "total": 11904
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "vyasanasametham-bandhumithradhikal",
+    "name": "Vyasanasametham Bandhumithradhikal",
+    "originalName": "വ്യസനസമേതം ബന്ധുമിത്രദികൾ",
+    "releaseYear": 2025,
+    "runTime": 114,
+    "director": {
+      "/director/vipin-s/": "Vipin S"
+    },
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/7/3/1/3/2/1273132-vysanasametham-bandhumithradhikal-0-230-0-345-crop.jpg?v=3a86024410",
+    "releaseDate": "2025-06-13",
+    "half": 25,
+    "one": 76,
+    "one_half": 112,
+    "two": 381,
+    "two_half": 728,
+    "three": 1714,
+    "three_half": 1087,
+    "four": 584,
+    "four_half": 82,
+    "five": 86,
+    "average": 3.19,
+    "total": 4875
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "how-to-train-your-dragon-2025",
+    "name": "How to Train Your Dragon",
+    "releaseYear": 2025,
+    "runTime": 125,
+    "director": {
+      "/director/dean-deblois/": "Dean DeBlois"
+    },
+    "genre": [
+      "Fantasy",
+      "Family",
+      "Adventure",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/8/0/1/1/6/980116-how-to-train-your-dragon-2025-0-230-0-345-crop.jpg?v=0d82dfeab8",
+    "releaseDate": "2025-06-13",
+    "average": 3.84,
+    "total": 914336,
+    "half": 2246,
+    "one": 3981,
+    "one_half": 3773,
+    "two": 15786,
+    "two_half": 27357,
+    "three": 103810,
+    "three_half": 141299,
+    "four": 280142,
+    "four_half": 113015,
+    "five": 222927
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "aabhyanthara-kuttavaali",
+    "name": "Aabhyanthara Kuttavaali",
+    "originalName": "ആഭ്യന്തര കുറ്റവാളി",
+    "releaseYear": 2025,
+    "runTime": 123,
+    "director": {
+      "/director/sethu-nath-padmakumar/": "Sethu Nath Padmakumar"
+    },
+    "genre": [
+      "Drama",
+      "Family"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/4/1/5/2/1124152-aabhyanthara-kuttavaali-0-230-0-345-crop.jpg?v=a3c936a863",
+    "releaseDate": "2025-06-06",
+    "half": 173,
+    "one": 195,
+    "one_half": 182,
+    "two": 345,
+    "two_half": 353,
+    "three": 369,
+    "three_half": 141,
+    "four": 69,
+    "four_half": 16,
+    "average": 2.75,
+    "total": 1859,
+    "five": 16
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "chotta-mumbai",
+    "name": "Chotta Mumbai",
+    "originalName": "ഛോട്ടാ മുംബൈ",
+    "releaseYear": 2007,
+    "runTime": 150,
+    "director": {
+      "/director/anwar-rasheed/": "Anwar Rasheed"
+    },
+    "genre": [
+      "Comedy",
+      "Action",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/6/4/6/6/1/164661-chotta-mumbai-0-230-0-345-crop.jpg?v=99b375b1ea",
+    "releaseDate": "2007-04-06",
+    "average": 3.67,
+    "total": 3715,
+    "half": 7,
+    "one": 28,
+    "one_half": 13,
+    "two": 68,
+    "two_half": 108,
+    "three": 456,
+    "three_half": 629,
+    "four": 1096,
+    "four_half": 340,
+    "five": 970
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "thug-life-2025",
+    "name": "Thug Life",
+    "originalName": "தக் லைஃப்",
+    "releaseYear": 2025,
+    "runTime": 165,
+    "director": {
+      "/director/mani-ratnam/": "Mani Ratnam"
+    },
+    "genre": [
+      "Drama",
+      "Action",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/4/2/5/3/0/942530-thug-life-2025-0-230-0-345-crop.jpg?v=e8545f8d92",
+    "releaseDate": "2025-06-05",
+    "half": 1840,
+    "one": 3316,
+    "one_half": 3287,
+    "two": 5597,
+    "two_half": 3332,
+    "three": 2059,
+    "three_half": 569,
+    "four": 260,
+    "four_half": 60,
+    "five": 81,
+    "average": 1.93,
+    "total": 20401
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "moonwalk-2025",
+    "name": "Moonwalk",
+    "originalName": "മൂൺവാക്ക്",
+    "releaseYear": 2025,
+    "runTime": 118,
+    "director": {
+      "/director/ak-vinod/": "A.K Vinod"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/1/0/7/8/5/710785-moonwalk-2025-0-230-0-345-crop.jpg?v=de60e055a7",
+    "releaseDate": "2025-05-30",
+    "half": 18,
+    "one": 54,
+    "one_half": 48,
+    "two": 187,
+    "two_half": 347,
+    "three": 686,
+    "three_half": 416,
+    "four": 219,
+    "four_half": 24,
+    "five": 38,
+    "average": 3.21,
+    "total": 2037
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "narivetta",
+    "name": "Narivetta",
+    "originalName": "നരിവേട്ട",
+    "releaseYear": 2025,
+    "runTime": 138,
+    "director": {
+      "/director/anuraj-manohar/": "Anuraj Manohar"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/4/1/7/4/2/841742-narivetta-0-230-0-345-crop.jpg?v=14edf59b18",
+    "releaseDate": "2025-05-23",
+    "half": 40,
+    "one": 146,
+    "one_half": 260,
+    "two": 969,
+    "two_half": 1495,
+    "three": 2615,
+    "three_half": 1377,
+    "four": 921,
+    "four_half": 123,
+    "five": 134,
+    "average": 2.93,
+    "total": 8080
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "detective-ujjwalan",
+    "name": "Detective Ujjwalan",
+    "originalName": "ഡിറ്റക്ടീവ് ഉജ്ജ്വലൻ",
+    "releaseYear": 2025,
+    "runTime": 124,
+    "director": {
+      "/director/indraneel-gk/": "Indraneel GK",
+      "/director/rahul-g-1/": "Rahul G"
+    },
+    "genre": [
+      "Mystery",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/2/0/2/3/9/0/202390-detective-ujjwalan-0-230-0-345-crop.jpg?v=7a727c2eb1",
+    "releaseDate": "2025-05-23",
+    "half": 81,
+    "one": 200,
+    "one_half": 364,
+    "two": 1211,
+    "two_half": 1480,
+    "three": 1836,
+    "three_half": 629,
+    "four": 265,
+    "four_half": 29,
+    "five": 41,
+    "average": 2.7,
+    "total": 6136
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "lovely-2025",
+    "name": "Lovely",
+    "originalName": "ലൗലി",
+    "releaseYear": 2025,
+    "runTime": 116,
+    "director": {
+      "/director/dileesh-nair/": "Dileesh Nair"
+    },
+    "genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/2/2/4/9/8/1022498-lovely-2025-0-230-0-345-crop.jpg?v=e8ef632090",
+    "releaseDate": "2025-05-16",
+    "half": 320,
+    "one": 185,
+    "one_half": 99,
+    "two": 126,
+    "two_half": 47,
+    "three": 33,
+    "average": 2.47,
+    "total": 833,
+    "three_half": 11,
+    "four": 6,
+    "five": 5,
+    "four_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "samshayam",
+    "name": "Samshayam",
+    "originalName": "സംശയം",
+    "releaseYear": 2025,
+    "runTime": 120,
+    "director": {
+      "/director/rajesh-ravi/": "Rajesh Ravi"
+    },
+    "genre": [
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/8/0/8/7/3/1280873-samshayam-0-230-0-345-crop.jpg?v=cefefa05ea",
+    "releaseDate": "2025-05-16",
+    "one": 57,
+    "one_half": 69,
+    "two": 167,
+    "two_half": 173,
+    "three": 183,
+    "four": 9,
+    "three_half": 40,
+    "half": 19,
+    "average": 2.92,
+    "total": 723,
+    "four_half": 2,
+    "five": 4
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "final-destination-bloodlines",
+    "name": "Final Destination Bloodlines",
+    "releaseYear": 2025,
+    "runTime": 110,
+    "director": {
+      "/director/zach-lipovsky/": "Zach Lipovsky",
+      "/director/adam-b-stein/": "Adam B. Stein"
+    },
+    "genre": [
+      "Mystery",
+      "Horror"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/5/0/2/6/2/2/502622-final-destination-bloodlines-0-230-0-345-crop.jpg?v=3c04d3a110",
+    "releaseDate": "2025-05-14",
+    "average": 3.22,
+    "total": 1044399,
+    "half": 6471,
+    "one": 15260,
+    "one_half": 16903,
+    "two": 64615,
+    "two_half": 91489,
+    "three": 261499,
+    "three_half": 237842,
+    "four": 231498,
+    "four_half": 48226,
+    "five": 70596
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "ltrbxd_slug": "prince-and-family",
+    "name": "Prince and Family",
+    "originalName": "പ്രിൻസ് and Family",
+    "releaseYear": 2025,
+    "runTime": 134,
+    "director": {
+      "/director/binto-stephen/": "Binto Stephen"
+    },
+    "genre": [
+      "Comedy",
+      "Family",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/2/1/5/3/1152153-prince-and-family-0-230-0-345-crop.jpg?v=667fda38b3",
+    "releaseDate": "2025-05-09",
+    "half": 343,
+    "one": 393,
+    "one_half": 385,
+    "two": 852,
+    "two_half": 940,
+    "three": 998,
+    "three_half": 390,
+    "four": 193,
+    "four_half": 19,
+    "five": 29,
+    "average": 2.58,
+    "total": 4542
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "ltrbxd_slug": "padakkalam",
+    "name": "Padakkalam",
+    "originalName": "പടക്കളം",
+    "releaseYear": 2025,
+    "runTime": 124,
+    "director": {
+      "/director/manu-swaraj/": "Manu Swaraj"
+    },
+    "genre": [
+      "Comedy",
+      "Fantasy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/3/6/2/4/2/1136242-padakkalam-0-230-0-345-crop.jpg?v=362c13f189",
+    "releaseDate": "2025-05-08",
+    "half": 28,
+    "one": 90,
+    "one_half": 120,
+    "two": 585,
+    "two_half": 1352,
+    "three": 5667,
+    "three_half": 7804,
+    "four": 6786,
+    "four_half": 1249,
+    "five": 1244,
+    "average": 3.43,
+    "total": 24925
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "sarkeet",
+    "name": "Sarkeet",
+    "originalName": "സർക്കീട്ട്",
+    "releaseYear": 2025,
+    "runTime": 125,
+    "director": {
+      "/director/thamar-k-v/": "Thamar K V"
+    },
+    "genre": [
+      "Family",
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/7/6/9/9/8/1276998-sarkeet-0-230-0-345-crop.jpg?v=35c1a759a1",
+    "releaseDate": "2025-05-08",
+    "half": 9,
+    "one": 48,
+    "one_half": 65,
+    "two": 257,
+    "two_half": 552,
+    "three": 1110,
+    "three_half": 690,
+    "four": 428,
+    "four_half": 52,
+    "five": 73,
+    "average": 3.17,
+    "total": 3284
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "retro-2025",
+    "name": "Retro",
+    "originalName": "ரெட்ரோ",
+    "releaseYear": 2025,
+    "runTime": 167,
+    "director": {
+      "/director/karthik-subbaraj/": "Karthik Subbaraj"
+    },
+    "genre": [
+      "Crime",
+      "Action",
+      "Drama",
+      "Romance"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/9/9/0/7/1149907-retro-2025-0-230-0-345-crop.jpg?v=a3688cc0cb",
+    "releaseDate": "2025-05-01",
+    "half": 385,
+    "one": 935,
+    "one_half": 1069,
+    "two": 3858,
+    "two_half": 5080,
+    "three": 8310,
+    "three_half": 5449,
+    "four": 3554,
+    "four_half": 643,
+    "five": 754,
+    "average": 2.8,
+    "total": 30037
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "hit-the-third-case",
+    "name": "HIT: The Third Case",
+    "originalName": "హిట్: ది థర్డ్ కేస్",
+    "releaseYear": 2025,
+    "runTime": 154,
+    "director": {
+      "/director/sailesh-kolanu/": "Sailesh Kolanu"
+    },
+    "genre": [
+      "Thriller",
+      "Action",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/5/6/1/9/8/956198-hit-the-third-case-0-230-0-345-crop.jpg?v=4101d9bc6f",
+    "releaseDate": "2025-05-01",
+    "one": 374,
+    "one_half": 521,
+    "two": 2127,
+    "two_half": 3390,
+    "three": 6751,
+    "three_half": 4470,
+    "four": 2912,
+    "four_half": 550,
+    "five": 696,
+    "half": 185,
+    "average": 2.88,
+    "total": 21976
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "thunderbolts",
+    "name": "Thunderbolts*",
+    "releaseYear": 2025,
+    "runTime": 127,
+    "director": {
+      "/director/jake-schreier/": "Jake Schreier"
+    },
+    "genre": [
+      "Science Fiction",
+      "Adventure",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/8/7/6/5/3/887653-thunderbolts-0-230-0-345-crop.jpg?v=80380bc773",
+    "releaseDate": "2025-05-01",
+    "average": 3.57,
+    "total": 1622819,
+    "half": 3393,
+    "one": 8843,
+    "one_half": 9963,
+    "two": 44845,
+    "two_half": 75190,
+    "three": 271700,
+    "three_half": 385381,
+    "four": 501320,
+    "four_half": 152260,
+    "five": 169924
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "thudarum",
+    "name": "Thudarum",
+    "originalName": "തുടരും",
+    "releaseYear": 2025,
+    "runTime": 164,
+    "director": {
+      "/director/tharun-moorthy/": "Tharun Moorthy"
+    },
+    "genre": [
+      "Drama",
+      "Action",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/5/0/3/1145503-thudarum-0-230-0-345-crop.jpg?v=9070f2cee0",
+    "releaseDate": "2025-04-25",
+    "half": 54,
+    "one": 145,
+    "one_half": 165,
+    "two": 867,
+    "two_half": 1776,
+    "three": 5704,
+    "three_half": 7290,
+    "four": 8228,
+    "four_half": 2671,
+    "five": 2960,
+    "average": 3.52,
+    "total": 29860
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "bazooka",
+    "name": "Bazooka",
+    "originalName": "ബസൂക്ക",
+    "releaseYear": 2025,
+    "runTime": 154,
+    "director": {
+      "/director/deeno-dennis/": "Deeno Dennis"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/8/5/1/9/8/885198-bazooka-0-230-0-345-crop.jpg?v=54ec6670a3",
+    "releaseDate": "2025-04-10",
+    "half": 236,
+    "one_half": 246,
+    "two": 453,
+    "two_half": 282,
+    "three": 197,
+    "three_half": 89,
+    "four": 34,
+    "one": 322,
+    "five": 16,
+    "four_half": 3,
+    "average": 2.62,
+    "total": 1878
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "alappuzha-gymkhana",
+    "name": "Alappuzha Gymkhana",
+    "originalName": "ആലപ്പുഴ ജിംഖാന",
+    "releaseYear": 2025,
+    "runTime": 140,
+    "director": {
+      "/director/khalid-rahman/": "Khalid Rahman"
+    },
+    "genre": [
+      "Comedy",
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/8/7/0/2/1128702-alappuzha-gymkhana-0-230-0-345-crop.jpg?v=58cf15f114",
+    "releaseDate": "2025-04-10",
+    "three": 6269,
+    "three_half": 5812,
+    "four": 4691,
+    "five": 765,
+    "one": 236,
+    "one_half": 313,
+    "two": 1340,
+    "two_half": 2466,
+    "four_half": 773,
+    "half": 77,
+    "average": 3.19,
+    "total": 22742
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "maranamass",
+    "name": "Maranamass",
+    "originalName": "മരണമാസ്സ്‌",
+    "releaseYear": 2025,
+    "runTime": 140,
+    "director": {
+      "/director/sivaprasad/": "Sivaprasad"
+    },
+    "genre": [
+      "Comedy",
+      "Thriller",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/5/8/4/9/1155849-maranamass-0-230-0-345-crop.jpg?v=edc5e5a052",
+    "releaseDate": "2025-04-10",
+    "one_half": 600,
+    "two": 1524,
+    "two_half": 2051,
+    "three": 3198,
+    "four": 889,
+    "five": 145,
+    "half": 189,
+    "one": 501,
+    "three_half": 1548,
+    "four_half": 126,
+    "average": 2.72,
+    "total": 10771
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "good-bad-ugly",
+    "name": "Good Bad Ugly",
+    "originalName": "குட் பேட் அக்லீ",
+    "releaseYear": 2025,
+    "runTime": 139,
+    "director": {
+      "/director/adhik-ravichandran/": "Adhik Ravichandran"
+    },
+    "genre": [
+      "Action",
+      "Crime",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/4/3/6/7/1144367-good-bad-ugly-0-230-0-345-crop.jpg?v=4ce5c5cb02",
+    "releaseDate": "2025-04-10",
+    "half": 1544,
+    "one": 1909,
+    "one_half": 1637,
+    "two": 3494,
+    "two_half": 3327,
+    "three": 4480,
+    "three_half": 2326,
+    "four": 1912,
+    "four_half": 370,
+    "five": 1036,
+    "average": 2.28,
+    "total": 22035
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "sikandar-2025-1",
+    "name": "Sikandar",
+    "originalName": "सिकंदर",
+    "releaseYear": 2025,
+    "runTime": 148,
+    "director": {
+      "/director/ar-murugadoss-1/": "A.R. Murugadoss"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/2/0/2/5/1142025-sikandar-2025-1-0-230-0-345-crop.jpg?v=7b49f87cd2",
+    "releaseDate": "2025-03-30",
+    "half": 1581,
+    "one": 1476,
+    "one_half": 807,
+    "two": 949,
+    "two_half": 438,
+    "three": 349,
+    "three_half": 116,
+    "four": 66,
+    "four_half": 16,
+    "five": 72,
+    "average": 1.67,
+    "total": 5870
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "empuraan",
+    "name": "Empuraan",
+    "originalName": "എമ്പുരാൻ",
+    "releaseYear": 2025,
+    "runTime": 179,
+    "director": {
+      "/director/prithviraj-sukumaran/": "Prithviraj Sukumaran"
+    },
+    "genre": [
+      "Thriller",
+      "Crime",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/5/5/3/7/4/3/553743-empuraan-0-230-0-345-crop.jpg?v=b38ac510fe",
+    "releaseDate": "2025-03-27",
+    "half": 278,
+    "one": 752,
+    "one_half": 874,
+    "two": 2780,
+    "two_half": 3662,
+    "three": 5533,
+    "three_half": 2914,
+    "four": 1758,
+    "four_half": 288,
+    "five": 431,
+    "average": 2.78,
+    "total": 19270
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "veera-dheera-sooran-part-2",
+    "name": "Veera Dheera Sooran: Part 2",
+    "originalName": "வீர தீர சூரன்: பாகம் 2",
+    "releaseYear": 2025,
+    "runTime": 160,
+    "director": {
+      "/director/s-u-arunkumar/": "S. U. Arunkumar"
+    },
+    "genre": [
+      "Drama",
+      "Action",
+      "Thriller",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/5/6/9/1083569-veera-dheera-sooran-part-2-0-230-0-345-crop.jpg?v=4cb5368bd4",
+    "releaseDate": "2025-03-27",
+    "half": 34,
+    "one": 121,
+    "one_half": 153,
+    "two": 741,
+    "two_half": 1522,
+    "three": 4547,
+    "three_half": 5713,
+    "four": 4682,
+    "four_half": 870,
+    "five": 637,
+    "average": 3.34,
+    "total": 19020
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "lucifer-2019",
+    "name": "Lucifer",
+    "originalName": "ലൂസിഫെർ",
+    "releaseYear": 2019,
+    "runTime": 174,
+    "director": {
+      "/director/prithviraj-sukumaran/": "Prithviraj Sukumaran"
+    },
+    "genre": [
+      "Thriller",
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/4/9/3/3/9/3/493393-lucifer-0-230-0-345-crop.jpg?v=7321edc4cb",
+    "releaseDate": "2019-03-28",
+    "average": 3.49,
+    "total": 14414,
+    "half": 52,
+    "one": 109,
+    "one_half": 119,
+    "two": 439,
+    "two_half": 725,
+    "three": 2764,
+    "three_half": 3309,
+    "four": 4255,
+    "four_half": 1207,
+    "five": 1435
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "ouseppinte-osiyathu",
+    "name": "Ouseppinte Osiyathu",
+    "originalName": "ഔസേപ്പിൻ്റെ ഒസിയത്ത്",
+    "releaseYear": 2025,
+    "runTime": 119,
+    "director": {
+      "/director/sarath-chandran-rj/": "Sarath Chandran RJ"
+    },
+    "genre": [
+      "Drama",
+      "Family"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/1/0/4/8/7/1110487-ouseppinte-osiyathu-0-230-0-345-crop.jpg?v=b776fb40a0",
+    "releaseDate": "2025-03-07",
+    "one_half": 47,
+    "two": 141,
+    "two_half": 239,
+    "three": 427,
+    "four": 72,
+    "half": 7,
+    "one": 23,
+    "three_half": 184,
+    "four_half": 4,
+    "five": 10,
+    "average": 3.17,
+    "total": 1154
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "machante-malakha",
+    "name": "Machante Malakha",
+    "originalName": "മച്ചാന്റെ മാലാഖ",
+    "releaseYear": 2025,
+    "director": {
+      "/director/boban-samuel/": "Boban Samuel"
+    },
+    "genre": [
+      "Family",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/8/0/2/3/1038023-machante-malakha-0-230-0-345-crop.jpg?v=4025797a4a",
+    "releaseDate": "2025-02-27",
+    "half": 156,
+    "one": 145,
+    "one_half": 67,
+    "two": 77,
+    "three": 40,
+    "three_half": 13,
+    "average": 2.54,
+    "total": 548,
+    "two_half": 40,
+    "four": 9,
+    "five": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:25+05:30",
+    "ltrbxd_slug": "get-set-baby",
+    "name": "Get-Set Baby",
+    "originalName": "ഗെറ്റ്-സെറ്റ് ബേബി",
+    "releaseYear": 2025,
+    "runTime": 137,
+    "director": {
+      "/director/vinay-govind/": "Vinay Govind"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/4/8/8/6/1084886-get-set-baby-0-230-0-345-crop.jpg?v=ae18a6a10a",
+    "releaseDate": "2025-02-21",
+    "half": 8,
+    "one_half": 18,
+    "two": 59,
+    "two_half": 57,
+    "three": 62,
+    "one": 22,
+    "three_half": 13,
+    "four": 9,
+    "four_half": 1,
+    "average": 2.94,
+    "total": 250,
+    "five": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "officer-on-duty",
+    "name": "Officer On Duty",
+    "releaseYear": 2025,
+    "runTime": 137,
+    "director": {
+      "/director/jithu-ashraf/": "Jithu Ashraf"
+    },
+    "genre": [
+      "Thriller",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/6/4/8/8/0/1164880-officer-on-duty-0-230-0-345-crop.jpg?v=849d27ebfa",
+    "releaseDate": "2025-02-20",
+    "half": 216,
+    "one": 306,
+    "one_half": 357,
+    "two": 1211,
+    "two_half": 1763,
+    "three": 4717,
+    "three_half": 4654,
+    "four": 3935,
+    "four_half": 727,
+    "five": 718,
+    "average": 3.14,
+    "total": 18604
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "daveed",
+    "name": "Daveed",
+    "originalName": "ദാവീദ്",
+    "releaseYear": 2025,
+    "runTime": 137,
+    "director": {
+      "/director/govind-vishnu/": "Govind Vishnu"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/9/7/1/6/1189716-daveed-0-230-0-345-crop.jpg?v=70c212f51b",
+    "releaseDate": "2025-02-14",
+    "one": 192,
+    "one_half": 240,
+    "two": 572,
+    "two_half": 624,
+    "three": 624,
+    "three_half": 174,
+    "four": 89,
+    "four_half": 10,
+    "five": 12,
+    "half": 88,
+    "average": 2.82,
+    "total": 2625
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "bromance-2025",
+    "name": "Bromance",
+    "originalName": "ബ്രോമാൻസ്",
+    "releaseYear": 2025,
+    "runTime": 139,
+    "director": {
+      "/director/arun-d-jose/": "Arun D Jose"
+    },
+    "genre": [
+      "Action",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/7/7/8/6/1157786-bromance-2025-0-230-0-345-crop.jpg?v=f6cbfdf91a",
+    "releaseDate": "2025-02-14",
+    "half": 251,
+    "one": 486,
+    "one_half": 465,
+    "two": 1080,
+    "two_half": 1074,
+    "three": 1249,
+    "three_half": 473,
+    "four": 256,
+    "four_half": 37,
+    "five": 44,
+    "average": 2.57,
+    "total": 5415
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "painkili",
+    "name": "Painkili",
+    "originalName": "പൈങ്കിളി",
+    "releaseYear": 2025,
+    "runTime": 139,
+    "director": {
+      "/director/sreejith-babu-1/": "Sreejith Babu"
+    },
+    "genre": [
+      "Romance",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/3/3/4/6/1173346-painkili-0-230-0-345-crop.jpg?v=75bcf4d265",
+    "releaseDate": "2025-02-14",
+    "half": 253,
+    "one": 465,
+    "one_half": 454,
+    "two": 932,
+    "two_half": 835,
+    "three": 952,
+    "three_half": 396,
+    "four": 304,
+    "four_half": 52,
+    "five": 76,
+    "average": 2.69,
+    "total": 4719
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "captain-america-brave-new-world",
+    "name": "Captain America: Brave New World",
+    "releaseYear": 2025,
+    "runTime": 119,
+    "director": {
+      "/director/julius-onah/": "Julius Onah"
+    },
+    "genre": [
+      "Science Fiction",
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/3/8/2/9/2/738292-captain-america-brave-new-world-0-230-0-345-crop.jpg?v=97dff5b720",
+    "releaseDate": "2025-02-14",
+    "average": 2.41,
+    "total": 779760,
+    "half": 16877,
+    "one": 41601,
+    "one_half": 53275,
+    "two": 144634,
+    "two_half": 160133,
+    "three": 205568,
+    "three_half": 91350,
+    "four": 48040,
+    "four_half": 6898,
+    "five": 11384
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "narayaneente-moonnaanmakkal",
+    "name": "Narayaneente Moonnaanmakkal",
+    "originalName": "നാരായണീൻ്റെ മൂന്നാൺമക്കൾ",
+    "releaseYear": 2024,
+    "runTime": 111,
+    "director": {
+      "/director/sharan-venugopal/": "Sharan Venugopal"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/5/6/8/2/6/956826-three-sons-of-narayani-0-230-0-345-crop.jpg?v=ac7cb73831",
+    "releaseDate": "2025-02-07",
+    "half": 24,
+    "one": 67,
+    "one_half": 87,
+    "two": 274,
+    "two_half": 494,
+    "three": 1555,
+    "three_half": 1127,
+    "four": 773,
+    "four_half": 110,
+    "five": 118,
+    "average": 3.25,
+    "total": 4629
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "interstellar",
+    "name": "Interstellar",
+    "releaseYear": 2014,
+    "runTime": 169,
+    "director": {
+      "/director/christopher-nolan/": "Christopher Nolan"
+    },
+    "genre": [
+      "Science Fiction",
+      "Drama",
+      "Adventure"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/6/2/1/117621-interstellar-0-230-0-345-crop.jpg?v=7ad89e6666",
+    "releaseDate": "2014-11-07",
+    "average": 4.44,
+    "total": 4912675,
+    "half": 7192,
+    "one": 17717,
+    "one_half": 9108,
+    "two": 57408,
+    "two_half": 47129,
+    "three": 256480,
+    "three_half": 262298,
+    "four": 953552,
+    "four_half": 707297,
+    "five": 2594494
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "vidaamuyarchi",
+    "name": "Vidaamuyarchi",
+    "originalName": "விடாமுயற்சி",
+    "releaseYear": 2025,
+    "runTime": 158,
+    "director": {
+      "/director/magizh-thirumeni/": "Magizh Thirumeni"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Mystery",
+      "Crime",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/5/4/2/6/0/854260-vidaamuyarchi-0-230-0-345-crop.jpg?v=0448041ad6",
+    "releaseDate": "2025-02-06",
+    "half": 260,
+    "one": 539,
+    "one_half": 800,
+    "two": 2724,
+    "two_half": 3750,
+    "three": 6275,
+    "three_half": 3928,
+    "four": 2273,
+    "four_half": 341,
+    "five": 417,
+    "average": 2.68,
+    "total": 21307
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "oru-jaathi-jaathakam-2025",
+    "name": "Oru Jaathi Jathakam",
+    "originalName": "ഒരു ജാതി  ജാതകം",
+    "releaseYear": 2025,
+    "director": {
+      "/director/m-mohanan/": "M. Mohanan"
+    },
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/6/6/2/5/1036625-oru-jaathi-jaathakam-0-230-0-345-crop.jpg?v=235c2b9e3f",
+    "releaseDate": "2025-01-31",
+    "one": 448,
+    "one_half": 527,
+    "two": 955,
+    "two_half": 801,
+    "three": 952,
+    "three_half": 332,
+    "four": 160,
+    "half": 355,
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "four_half": 15,
+    "five": 26,
+    "runTime": 122,
+    "average": 2.55,
+    "total": 4571
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "ltrbxd_slug": "ponman",
+    "name": "Ponman",
+    "originalName": "പൊൻMAN",
+    "releaseYear": 2025,
+    "runTime": 125,
+    "director": {
+      "/director/jyothish-shankar/": "Jyothish Shankar"
+    },
+    "genre": [
+      "Comedy",
+      "Thriller",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/7/3/4/7/1127347-ponman-0-230-0-345-crop.jpg?v=c28d617ff2",
+    "releaseDate": "2025-01-30",
+    "one": 39,
+    "two": 297,
+    "two_half": 743,
+    "three": 3487,
+    "three_half": 5759,
+    "four": 7313,
+    "four_half": 1464,
+    "five": 1314,
+    "half": 16,
+    "one_half": 57,
+    "average": 3.65,
+    "total": 20489
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "anpodu-kanmani",
+    "originalName": "അന്‍പോട് കണ്‍മണി",
+    "releaseYear": 2025,
+    "director": {
+      "/director/liju-thomaz/": "Liju Thomaz"
+    },
+    "genre": [
+      "Drama",
+      "Family"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/2/0/2/3/9/8/202398-anpodu-kanmani-0-230-0-345-crop.jpg?v=bb15b3f1a2",
+    "releaseDate": "2025-01-24",
+    "one": 90,
+    "one_half": 89,
+    "two": 156,
+    "two_half": 103,
+    "name": "Anpodu Kanmani",
+    "runTime": 120,
+    "half": 71,
+    "three": 114,
+    "three_half": 30,
+    "four": 27,
+    "five": 3,
+    "average": 2.82,
+    "total": 684,
+    "four_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "am-ah",
+    "name": "Am Ah",
+    "originalName": "അം അഃ",
+    "releaseYear": 2025,
+    "runTime": 113,
+    "director": {
+      "/director/thomas-sebastian/": "Thomas Sebastian"
+    },
+    "genre": [
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/7/9/7/0/3/1279703-am-ah-0-230-0-345-crop.jpg?v=2126947030",
+    "releaseDate": "2025-01-24",
+    "two": 122,
+    "two_half": 105,
+    "three": 151,
+    "four": 28,
+    "half": 15,
+    "one": 60,
+    "one_half": 44,
+    "three_half": 43,
+    "five": 7,
+    "average": 2.98,
+    "total": 578,
+    "four_half": 3
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "dominic-and-the-ladies-purse",
+    "name": "Dominic and the Ladies' Purse",
+    "originalName": "ഡൊമിനിക് ആൻഡ് ലേഡീസ് പേഴ്സ്",
+    "releaseYear": 2025,
+    "runTime": 151,
+    "director": {
+      "/director/gautham-vasudev-menon/": "Gautham Vasudev Menon"
+    },
+    "genre": [
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/8/5/5/9/3/1185593-dominic-and-the-ladies-purse-0-230-0-345-crop.jpg?v=16aa2ccdcc",
+    "releaseDate": "2025-01-23",
+    "half": 76,
+    "one": 234,
+    "one_half": 305,
+    "two": 1061,
+    "two_half": 1584,
+    "three": 2577,
+    "three_half": 1300,
+    "four": 703,
+    "four_half": 92,
+    "five": 91,
+    "average": 2.83,
+    "total": 8023
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "ltrbxd_slug": "pravinkoodu-shappu",
+    "name": "Pravinkoodu Shappu",
+    "originalName": "പ്രാവിൻകൂട് ഷാപ്പു",
+    "releaseYear": 2025,
+    "runTime": 146,
+    "director": {
+      "/director/sreeraj-sreenivasan/": "Sreeraj Sreenivasan"
+    },
+    "genre": [
+      "Thriller",
+      "Crime",
+      "Mystery"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/3/5/8/2/4/1135824-pravinkoodu-shappu-0-230-0-345-crop.jpg?v=38659005eb",
+    "releaseDate": "2025-01-16",
+    "half": 24,
+    "one": 76,
+    "one_half": 141,
+    "two": 663,
+    "two_half": 1206,
+    "three": 3088,
+    "three_half": 1939,
+    "four": 1074,
+    "four_half": 144,
+    "five": 123,
+    "average": 3.1,
+    "total": 8478
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "game-changer-2025",
+    "name": "Game Changer",
+    "originalName": "గేమ్‌ ఛేంజర్‌",
+    "releaseYear": 2025,
+    "runTime": 164,
+    "director": {
+      "/director/shankar-5/": "Shankar"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/2/8/7/6/2/728762-game-changer-2025-0-230-0-345-crop.jpg?v=c2ae5bada6",
+    "releaseDate": "2025-01-10",
+    "half": 1326,
+    "one": 2056,
+    "one_half": 2053,
+    "two": 3882,
+    "two_half": 2634,
+    "three": 1788,
+    "three_half": 469,
+    "four": 266,
+    "four_half": 34,
+    "five": 105,
+    "average": 2.03,
+    "total": 14613
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "ennu-swantham-punyalan",
+    "name": "Ennu Swantham Punyalan",
+    "originalName": "എന്ന് സ്വന്തം പുണ്യാളൻ",
+    "releaseYear": 2025,
+    "runTime": 127,
+    "half": 12,
+    "one": 26,
+    "one_half": 28,
+    "two": 70,
+    "two_half": 57,
+    "three": 55,
+    "three_half": 15,
+    "director": {
+      "/director/mahesh-madhu/": "Mahesh Madhu"
+    },
+    "genre": [
+      "Fantasy",
+      "Comedy",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/5/3/4/0/1085340-ennu-swantham-punyalan-0-230-0-345-crop.jpg?v=5ce4a32834",
+    "releaseDate": "2025-01-10",
+    "four": 10,
+    "four_half": 2,
+    "average": 2.95,
+    "total": 275
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "rekhachithram",
+    "name": "Rekhachithram",
+    "originalName": "രേഖചിത്രം",
+    "releaseYear": 2025,
+    "runTime": 139,
+    "director": {
+      "/director/jofin-t-chacko/": "Jofin T. Chacko"
+    },
+    "genre": [
+      "Thriller",
+      "Mystery",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/3/9/5/2/1173952-rekhachithram-0-230-0-345-crop.jpg?v=43fef78992",
+    "releaseDate": "2025-01-09",
+    "half": 19,
+    "one": 74,
+    "one_half": 141,
+    "two": 632,
+    "two_half": 1424,
+    "three": 4861,
+    "three_half": 5190,
+    "four": 4023,
+    "four_half": 609,
+    "five": 605,
+    "average": 3.38,
+    "total": 17578
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "identity-2025",
+    "director": {
+      "/director/anas-khan/": "Anas Khan",
+      "/director/akhil-paul/": "Akhil Paul"
+    },
+    "genre": [
+      "Mystery",
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/1/1/9/2/5/911925-identity-2025-0-230-0-345-crop.jpg?v=e337a16c27",
+    "releaseDate": "2025-01-02",
+    "runTime": 158,
+    "half": 218,
+    "one": 487,
+    "one_half": 628,
+    "two": 1865,
+    "two_half": 2332,
+    "three": 3037,
+    "three_half": 1332,
+    "four": 861,
+    "four_half": 112,
+    "five": 151,
+    "name": "Identity",
+    "originalName": "ഐഡന്റിറ്റി",
+    "releaseYear": 2025,
+    "average": 2.61,
+    "total": 11023
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "barroz",
+    "director": {
+      "/director/mohanlal/": "Mohanlal"
+    },
+    "genre": [
+      "Adventure",
+      "Thriller",
+      "Fantasy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/5/5/3/7/6/4/553764-barroz-guardian-of-treasures-0-230-0-345-crop.jpg?v=290acb5caa",
+    "releaseDate": "2024-12-25",
+    "half": 669,
+    "one": 460,
+    "one_half": 252,
+    "two": 301,
+    "two_half": 125,
+    "three": 88,
+    "three_half": 18,
+    "four": 19,
+    "five": 10,
+    "runTime": 154,
+    "name": "Barroz",
+    "originalName": "ബറോസ്",
+    "releaseYear": 2024,
+    "average": 2.28,
+    "total": 1943,
+    "four_half": 1
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "marco-2024",
+    "director": {
+      "/director/haneef-adeni/": "Haneef Adeni"
+    },
+    "genre": [
+      "Crime",
+      "Thriller",
+      "Action"
+    ],
+    "half": 1032,
+    "one": 1209,
+    "one_half": 1232,
+    "two": 3025,
+    "two_half": 3304,
+    "three": 5156,
+    "three_half": 2965,
+    "four": 2451,
+    "four_half": 511,
+    "five": 735,
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/7/2/6/0/1/1072601-marco-0-230-0-345-crop.jpg?v=3b097c9a16",
+    "releaseDate": "2024-12-20",
+    "runTime": 141,
+    "average": 2.59,
+    "total": 21620,
+    "name": "Marco",
+    "originalName": "മാർക്കോ",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "viduthalai-part-ii",
+    "director": {
+      "/director/vetrimaaran/": "Vetrimaaran"
+    },
+    "genre": [
+      "Action",
+      "Drama",
+      "Thriller"
+    ],
+    "half": 46,
+    "one": 89,
+    "one_half": 117,
+    "two": 623,
+    "two_half": 1195,
+    "three": 3376,
+    "three_half": 3455,
+    "four": 3824,
+    "four_half": 1119,
+    "five": 1007,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/1/9/5/7/3/919573-viduthalai-part-ii-0-230-0-345-crop.jpg?v=6298759652",
+    "releaseDate": "2024-12-20",
+    "runTime": 172,
+    "average": 3.41,
+    "total": 14851,
+    "name": "Viduthalai: Part II",
+    "originalName": "விடுதலை: பாகம் II",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "mufasa-the-lion-king",
+    "director": {
+      "/director/barry-jenkins/": "Barry Jenkins"
+    },
+    "genre": [
+      "Family",
+      "Adventure",
+      "Animation"
+    ],
+    "average": 2.91,
+    "total": 406885,
+    "half": 5600,
+    "one": 11755,
+    "one_half": 14081,
+    "two": 43220,
+    "two_half": 51332,
+    "three": 105235,
+    "three_half": 64037,
+    "four": 64125,
+    "four_half": 14649,
+    "five": 32851,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "image": "https://a.ltrbxd.com/resized/film-poster/6/8/2/7/5/4/682754-mufasa-the-lion-king-0-230-0-345-crop.jpg?v=eb5c9fcffd",
+    "releaseDate": "2024-12-20",
+    "runTime": 118,
+    "releaseYear": 2024,
+    "name": "Mufasa: The Lion King"
+  },
+  {
+    "enable": true,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "ltrbxd_slug": "ed-extra-decent",
+    "director": {
+      "/director/aamir-pallikkal/": "Aamir Pallikkal"
+    },
+    "genre": [
+      "Family",
+      "Drama",
+      "Comedy"
+    ],
+    "one": 166,
+    "one_half": 168,
+    "two": 499,
+    "two_half": 637,
+    "three": 981,
+    "three_half": 447,
+    "four": 235,
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/7/9/0/3/9/1179039-e-d-extra-decent-0-230-0-345-crop.jpg?v=eab79ea1b7",
+    "four_half": 22,
+    "five": 30,
+    "releaseDate": "2024-12-20",
+    "runTime": 122,
+    "half": 67,
+    "releaseYear": 2024,
+    "name": "E D - Extra Decent",
+    "average": 2.98,
+    "total": 3252
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "rifle-club",
+    "director": {
+      "/director/aashiq-abu/": "Aashiq Abu"
+    },
+    "half": 57,
+    "one": 154,
+    "one_half": 145,
+    "two": 702,
+    "two_half": 1370,
+    "three": 4414,
+    "three_half": 5286,
+    "four": 5970,
+    "four_half": 1163,
+    "five": 1141,
+    "last_updated_at": "2026-01-09T09:28+05:30",
+    "genre": [
+      "Thriller",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/4/4/6/8/1064468-rifle-club-0-230-0-345-crop.jpg?v=ae3f2da0e3",
+    "releaseDate": "2024-12-19",
+    "runTime": 113,
+    "average": 3.39,
+    "total": 20402,
+    "name": "Rifle Club",
+    "originalName": "റൈഫിൾ ക്ലബ്ബ്",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "rudhiram",
+    "director": {
+      "/director/jisho-lon-antony/": "Jisho Lon Antony"
+    },
+    "half": 5,
+    "one": 8,
+    "one_half": 4,
+    "two": 23,
+    "two_half": 17,
+    "three": 19,
+    "four": 1,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "four_half": 1,
+    "five": 1,
+    "genre": [
+      "Drama",
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/4/0/6/4/4/940644-rudhiram-0-230-0-345-crop.jpg?v=4259148f04",
+    "three_half": 4,
+    "releaseDate": "2024-12-13",
+    "runTime": 124,
+    "name": "Rudhiram",
+    "originalName": "രുധിരം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "pushpa-2-the-rule",
+    "average": 2.74,
+    "total": 29735,
+    "half": 1412,
+    "one": 1809,
+    "one_half": 1805,
+    "two": 4540,
+    "two_half": 4764,
+    "three": 6760,
+    "three_half": 3996,
+    "four": 2923,
+    "four_half": 699,
+    "five": 1027,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "director": {
+      "/director/sukumar/": "Sukumar"
+    },
+    "genre": [
+      "Crime",
+      "Drama",
+      "Action",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/7/2/0/3/0/772030-pushpa-2-the-rule-0-230-0-345-crop.jpg?v=e736c1fd72",
+    "releaseDate": "2024-12-05",
+    "runTime": 198,
+    "name": "Pushpa 2 - The Rule",
+    "originalName": "పుష్పా 2 - The Rule",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "vallyettan",
+    "average": 3.27,
+    "total": 915,
+    "half": 8,
+    "one": 21,
+    "one_half": 17,
+    "two": 86,
+    "two_half": 94,
+    "three": 316,
+    "three_half": 179,
+    "four": 134,
+    "four_half": 19,
+    "five": 41,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "director": {
+      "/director/shaji-kailas/": "Shaji Kailas"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/2/0/2/1/5/8/202158-vallyettan-0-230-0-345-crop.jpg?v=54eee95a41",
+    "releaseDate": "2000-09-01",
+    "runTime": 162,
+    "name": "Vallyettan",
+    "originalName": "വല്ല്യേട്ടന്‍",
+    "releaseYear": 2000
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "sookshmadarshini",
+    "average": 3.63,
+    "total": 31686,
+    "half": 52,
+    "one": 94,
+    "one_half": 103,
+    "two": 659,
+    "two_half": 1312,
+    "three": 5502,
+    "three_half": 8600,
+    "four": 11101,
+    "four_half": 2348,
+    "five": 1915,
+    "last_updated_at": "2026-01-09T09:19+05:30",
+    "director": {
+      "/director/mc-jithin/": "MC Jithin"
+    },
+    "genre": [
+      "Thriller",
+      "Mystery",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/5/4/8/8/7/854887-sookshmadarshini-0-230-0-345-crop.jpg?v=dae4514406",
+    "releaseDate": "2024-11-22",
+    "runTime": 142,
+    "name": "Sookshmadarshini",
+    "originalName": "സൂക്ഷ്മദര്‍ശിനി",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "hello-mummy",
+    "average": 2.67,
+    "total": 3653,
+    "half": 116,
+    "one": 289,
+    "one_half": 364,
+    "two": 873,
+    "two_half": 833,
+    "three": 783,
+    "three_half": 238,
+    "four": 120,
+    "four_half": 22,
+    "five": 15,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "director": {
+      "/director/vaishakh-elans/": "Vaishakh Elans"
+    },
+    "genre": [
+      "Fantasy",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/3/3/1/8/1123318-hello-mummy-0-230-0-345-crop.jpg?v=8c51521269",
+    "releaseDate": "2024-11-21",
+    "runTime": 136,
+    "name": "Hello Mummy",
+    "originalName": "ഹലോ മമ്മി",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "anand-sreebala",
+    "half": 25,
+    "one": 67,
+    "one_half": 149,
+    "two": 433,
+    "two_half": 635,
+    "three": 934,
+    "three_half": 371,
+    "four": 213,
+    "four_half": 20,
+    "five": 30,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "director": {
+      "/director/vishnu-vinay/": "Vishnu Vinay"
+    },
+    "genre": [
+      "Thriller",
+      "Mystery",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/7/2/8/8/1127288-anand-sreebala-0-230-0-345-crop.jpg?v=1796923ec4",
+    "releaseDate": "2024-11-15",
+    "runTime": 134,
+    "name": "Anand Sreebala",
+    "originalName": "ആനന്ദ് ശ്രീബാല",
+    "releaseYear": 2024,
+    "average": 3.03,
+    "total": 2877
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "kanguva",
+    "average": 1.62,
+    "total": 12945,
+    "half": 2503,
+    "one": 2547,
+    "one_half": 1897,
+    "two": 2621,
+    "two_half": 1563,
+    "three": 1141,
+    "three_half": 334,
+    "four": 214,
+    "four_half": 32,
+    "five": 93,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "director": {
+      "/director/siva/": "Siva"
+    },
+    "genre": [
+      "Thriller",
+      "Fantasy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/5/4/9/2/8/4/549284-kanguva-0-230-0-345-crop.jpg?v=74c326b501",
+    "releaseDate": "2024-11-14",
+    "runTime": 154,
+    "name": "Kanguva",
+    "originalName": "கங்குவா",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "oru-anweshanathinte-thudakkam",
+    "half": 4,
+    "one": 4,
+    "one_half": 1,
+    "two": 2,
+    "two_half": 2,
+    "three": 1,
+    "three_half": 1,
+    "last_updated_at": "2026-01-09T09:20+05:30",
+    "director": {
+      "/director/nishad-m-a/": "Nishad M A"
+    },
+    "genre": [
+      "Crime",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/5/7/8/5/8/1157858-oru-anweshanathinte-thudakkam-0-230-0-345-crop.jpg?v=8f1f8b1eb9",
+    "releaseDate": "2024-11-08",
+    "runTime": 181,
+    "name": "Oru Anweshanathinte Thudakkam",
+    "originalName": "ഒരു  അന്വേഷണത്തിന്റ്റെ തുടക്കം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "mura-2024",
+    "average": 3.13,
+    "total": 3464,
+    "half": 25,
+    "one": 69,
+    "one_half": 122,
+    "two": 373,
+    "two_half": 593,
+    "three": 1157,
+    "three_half": 631,
+    "four": 383,
+    "four_half": 58,
+    "five": 53,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/muhammad-musthafa/": "Muhammad Musthafa"
+    },
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/1/2/2/0/2/1112202-mura-2024-0-230-0-345-crop.jpg?v=26d836867c",
+    "releaseDate": "2024-11-08",
+    "runTime": 129,
+    "name": "Mura",
+    "originalName": "മുറ",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "i-am-kathalan",
+    "average": 3.1,
+    "total": 8220,
+    "half": 17,
+    "one": 51,
+    "one_half": 101,
+    "two": 530,
+    "two_half": 1176,
+    "three": 3181,
+    "three_half": 1966,
+    "four": 967,
+    "four_half": 118,
+    "five": 113,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/girish-a-d/": "Girish A. D."
+    },
+    "genre": [
+      "Thriller",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/4/3/7/0/8/943708-i-am-kathalan-0-230-0-345-crop.jpg?v=1e9d0032c1",
+    "releaseDate": "2024-11-07",
+    "runTime": 111,
+    "name": "I Am Kathalan",
+    "originalName": "I Am കാതലൻ",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "singham-again",
+    "average": 2.03,
+    "total": 8619,
+    "half": 1526,
+    "one": 1558,
+    "one_half": 1004,
+    "two": 1693,
+    "two_half": 1038,
+    "three": 1006,
+    "three_half": 333,
+    "four": 260,
+    "four_half": 45,
+    "five": 156,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/rohit-shetty/": "Rohit Shetty"
+    },
+    "genre": [
+      "Action",
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/1/3/8/5/4/913854-singham-again-0-230-0-345-crop.jpg?v=eaf7cfe6a0",
+    "releaseDate": "2024-11-01",
+    "runTime": 145,
+    "name": "Singham Again",
+    "originalName": "सिंघम अगेन",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "lucky-baskhar",
+    "average": 3.68,
+    "total": 41609,
+    "half": 66,
+    "one": 151,
+    "one_half": 162,
+    "two": 672,
+    "two_half": 1296,
+    "three": 5202,
+    "three_half": 8838,
+    "four": 15289,
+    "four_half": 5073,
+    "five": 4860,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/venky-atluri/": "Venky Atluri"
+    },
+    "genre": [
+      "Thriller",
+      "Drama",
+      "Crime"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/2/8/9/1/1122891-lucky-baskhar-0-230-0-345-crop.jpg?v=fa25155b94",
+    "releaseDate": "2024-10-31",
+    "runTime": 148,
+    "name": "Lucky Baskhar",
+    "originalName": "లక్కీ భాస్కర్‌",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "amaran-2024",
+    "average": 3.57,
+    "total": 25554,
+    "half": 112,
+    "one": 188,
+    "one_half": 230,
+    "two": 807,
+    "two_half": 1464,
+    "three": 4449,
+    "three_half": 5291,
+    "four": 7432,
+    "four_half": 2413,
+    "five": 3168,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/rajkumar-periasamy/": "Rajkumar Periasamy"
+    },
+    "genre": [
+      "Adventure",
+      "Action",
+      "Drama",
+      "War"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/3/2/9/4/8/832948-amaran-2024-0-230-0-345-crop.jpg?v=0785aec181",
+    "releaseDate": "2024-10-31",
+    "runTime": 169,
+    "name": "Amaran",
+    "originalName": "அமரன்",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "pani",
+    "average": 2.83,
+    "total": 8891,
+    "half": 182,
+    "one": 317,
+    "one_half": 427,
+    "two": 1228,
+    "two_half": 1535,
+    "three": 2495,
+    "three_half": 1377,
+    "four": 968,
+    "four_half": 173,
+    "five": 189,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/joju-george/": "Joju George"
+    },
+    "genre": [
+      "Crime",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/8/0/3/0/5/1080305-pani-0-230-0-345-crop.jpg?v=78c9890063",
+    "releaseDate": "2024-10-24",
+    "runTime": 141,
+    "name": "Pani",
+    "originalName": "പണി",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "venom-the-last-dance",
+    "average": 2.53,
+    "total": 482829,
+    "half": 12487,
+    "one": 27959,
+    "one_half": 32691,
+    "two": 79773,
+    "two_half": 80482,
+    "three": 116735,
+    "three_half": 53747,
+    "four": 45083,
+    "four_half": 9423,
+    "five": 24449,
+    "last_updated_at": "2026-01-09T09:21+05:30",
+    "director": {
+      "/director/kelly-marcel/": "Kelly Marcel"
+    },
+    "genre": [
+      "Action",
+      "Science Fiction",
+      "Adventure"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/1/9/3/2/0/819320-venom-the-last-dance-0-230-0-345-crop.jpg?v=6a049e8f65",
+    "releaseDate": "2024-10-25",
+    "runTime": 109,
+    "releaseYear": 2024,
+    "name": "Venom: The Last Dance"
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "porattu-nadakam",
+    "half": 31,
+    "one": 41,
+    "one_half": 18,
+    "two": 25,
+    "two_half": 7,
+    "three": 12,
+    "three_half": 5,
+    "four": 1,
+    "five": 1,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/naushad-saffron/": "Naushad Saffron"
+    },
+    "genre": [
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/0/3/3/6/5/1203365-porattu-nadakam-0-230-0-345-crop.jpg?v=909e77ae34",
+    "releaseDate": "2024-10-18",
+    "runTime": 125,
+    "name": "Porattu Nadakam",
+    "originalName": "പൊറാട്ടു നാടകം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "bougainvillea",
+    "average": 2.96,
+    "total": 10465,
+    "half": 68,
+    "one": 202,
+    "one_half": 319,
+    "two": 1211,
+    "two_half": 1877,
+    "three": 3523,
+    "three_half": 1872,
+    "four": 1076,
+    "four_half": 154,
+    "five": 163,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/amal-neerad-1/": "Amal Neerad"
+    },
+    "genre": [
+      "Mystery",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/4/1/5/1/1064151-bougainvillea-0-230-0-345-crop.jpg?v=9c6b778e09",
+    "releaseDate": "2024-10-17",
+    "runTime": 138,
+    "name": "Bougainvillea",
+    "originalName": "ബോഗയ്ൻവില്ല",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "vettaiyan",
+    "average": 2.88,
+    "total": 21898,
+    "half": 174,
+    "one": 433,
+    "one_half": 613,
+    "two": 2446,
+    "two_half": 4048,
+    "three": 7564,
+    "three_half": 4112,
+    "four": 1965,
+    "four_half": 259,
+    "five": 284,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/t-j-gnanavel/": "T. J. Gnanavel"
+    },
+    "genre": [
+      "Crime",
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/8/6/3/3/0/986330-vettaiyan-0-230-0-345-crop.jpg?v=4cbec04ede",
+    "releaseDate": "2024-10-10",
+    "runTime": 161,
+    "name": "Vettaiyan",
+    "originalName": "வேட்டையன்",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "thekku-vadakku",
+    "average": 2.66,
+    "total": 598,
+    "half": 114,
+    "one": 134,
+    "one_half": 86,
+    "two": 137,
+    "two_half": 54,
+    "three": 51,
+    "three_half": 10,
+    "four": 9,
+    "five": 3,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/prem-shankar/": "Prem Shankar"
+    },
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/7/3/2/2/1127322-thekku-vadakku-0-230-0-345-crop.jpg?v=fb331c95dc",
+    "releaseDate": "2024-10-04",
+    "runTime": 129,
+    "name": "Thekku Vadakku",
+    "originalName": "തെക്കു വടക്ക്",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "pushpaka-vimanam-2024",
+    "half": 2,
+    "one": 1,
+    "two": 4,
+    "two_half": 2,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/ullas-krishna/": "Ullas Krishna"
+    },
+    "genre": [
+      "Fantasy",
+      "Comedy",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/4/4/3/4/5/1144345-pushpaka-vimanam-2024-0-230-0-345-crop.jpg?v=15435ff030",
+    "releaseDate": "2024-10-04",
+    "runTime": 136,
+    "name": "Pushpaka Vimanam",
+    "originalName": "പുഷ്പക വിമാനം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "joker-folie-a-deux",
+    "average": 2.35,
+    "total": 842237,
+    "half": 44105,
+    "one": 85640,
+    "one_half": 77610,
+    "two": 172405,
+    "two_half": 128708,
+    "three": 152203,
+    "three_half": 80458,
+    "four": 66487,
+    "four_half": 14614,
+    "five": 20007,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/todd-phillips/": "Todd Phillips"
+    },
+    "genre": [
+      "Thriller",
+      "Crime",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/0/0/8/5/8/800858-joker-folie-a-deux-0-230-0-345-crop.jpg?v=a4bf0389e2",
+    "releaseDate": "2024-10-02",
+    "runTime": 138,
+    "releaseYear": 2024,
+    "name": "Joker: Folie à Deux"
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "devara-part-1",
+    "average": 2.6,
+    "total": 16996,
+    "half": 471,
+    "one": 951,
+    "one_half": 1138,
+    "two": 3100,
+    "two_half": 3669,
+    "three": 4280,
+    "three_half": 1778,
+    "four": 1099,
+    "four_half": 156,
+    "five": 354,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/koratala-siva/": "Koratala Siva"
+    },
+    "genre": [
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/2/8/7/6/6/728766-devara-part-1-0-230-0-345-crop.jpg?v=7727d2bed5",
+    "releaseDate": "2024-09-27",
+    "runTime": 175,
+    "name": "Devara: Part 1",
+    "originalName": "దేవర: Part 1",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "cup",
+    "half": 8,
+    "one": 12,
+    "one_half": 5,
+    "two": 8,
+    "two_half": 3,
+    "three_half": 3,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/sanju-v-samuel/": "Sanju V Samuel"
+    },
+    "genre": [
+      "Family",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/3/8/9/5/3/838953-cup-0-230-0-345-crop.jpg?v=0e93bc8a81",
+    "releaseDate": "2024-09-27",
+    "name": "Cup",
+    "originalName": "കപ്പ്",
+    "releaseYear": 2024,
+    "three": 1
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "meiyazhagan",
+    "average": 4.19,
+    "total": 43463,
+    "half": 32,
+    "one": 66,
+    "one_half": 67,
+    "two": 283,
+    "two_half": 467,
+    "three": 2214,
+    "three_half": 4031,
+    "four": 12706,
+    "four_half": 7922,
+    "five": 15675,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/c-prem-kumar/": "C. Prem Kumar"
+    },
+    "genre": [
+      "Drama",
+      "Family"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/2/4/2/2/9/1024229-meiyazhagan-0-230-0-345-crop.jpg?v=12411597ce",
+    "releaseDate": "2024-09-27",
+    "runTime": 177,
+    "name": "Meiyazhagan",
+    "originalName": "மெய்யழகன்",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "kadha-innuvare",
+    "half": 38,
+    "one": 60,
+    "one_half": 65,
+    "two": 147,
+    "two_half": 123,
+    "three": 150,
+    "four": 52,
+    "five": 13,
+    "last_updated_at": "2026-01-09T09:22+05:30",
+    "director": {
+      "/director/vishnu-mohan-1/": "Vishnu Mohan"
+    },
+    "three_half": 51,
+    "average": 2.98,
+    "total": 703,
+    "four_half": 4,
+    "genre": [
+      "Romance",
+      "Drama",
+      "Family"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/3/8/0/7/9/1038079-kadha-innuvare-0-230-0-345-crop.jpg?v=ef61b03d6d",
+    "releaseDate": "2024-09-20",
+    "runTime": 129,
+    "name": "Kadha Innuvare",
+    "originalName": "കഥ ഇന്നുവരെ",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "arm-2024",
+    "average": 3.23,
+    "total": 12451,
+    "half": 31,
+    "one": 104,
+    "one_half": 142,
+    "two": 642,
+    "two_half": 1431,
+    "three": 3820,
+    "three_half": 3094,
+    "four": 2306,
+    "four_half": 433,
+    "five": 448,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "director": {
+      "/director/jithin-laal/": "Jithin Laal"
+    },
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/8/0/1/2/4/3/801243-ajayante-randam-moshanam-0-230-0-345-crop.jpg?v=d581959423",
+    "releaseDate": "2024-09-12",
+    "runTime": 147,
+    "name": "A.R.M",
+    "originalName": "അജയന്റെ രണ്ടാം മോഷണം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "kondal",
+    "average": 2.82,
+    "total": 1379,
+    "half": 65,
+    "one": 165,
+    "one_half": 155,
+    "two": 340,
+    "two_half": 274,
+    "three": 281,
+    "three_half": 55,
+    "four": 34,
+    "four_half": 2,
+    "five": 8,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "director": {
+      "/director/ajith-mampally/": "Ajith Mampally"
+    },
+    "genre": [
+      "Drama",
+      "Action"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/6/5/9/0/2/1065902-kondal-0-230-0-345-crop.jpg?v=897dfaf855",
+    "releaseDate": "2024-09-13",
+    "runTime": 144,
+    "name": "Kondal",
+    "originalName": "കൊണ്ടല്‍",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "bad-boyz",
+    "half": 335,
+    "one": 168,
+    "one_half": 75,
+    "two": 83,
+    "two_half": 30,
+    "three": 14,
+    "five": 9,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "director": {
+      "/director/omar-lulu/": "Omar Lulu"
+    },
+    "genre": [
+      "Crime",
+      "Action",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/6/1/0/1/7/1161017-bad-boyz-0-230-0-345-crop.jpg?v=73b0cdfe96",
+    "releaseDate": "2024-09-13",
+    "runTime": 148,
+    "releaseYear": 2024,
+    "name": "Bad Boyz",
+    "average": 2.43,
+    "total": 723,
+    "three_half": 7,
+    "four": 2
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "kishkindha-kaandam",
+    "average": 3.97,
+    "total": 28550,
+    "half": 26,
+    "one": 68,
+    "one_half": 74,
+    "two": 320,
+    "two_half": 649,
+    "three": 2579,
+    "three_half": 4660,
+    "four": 10757,
+    "four_half": 4740,
+    "five": 4677,
+    "last_updated_at": "2026-01-09T09:23+05:30",
+    "director": {
+      "/director/dinjith-ayyathan/": "Dinjith Ayyathan"
+    },
+    "genre": [
+      "Drama",
+      "Thriller",
+      "Adventure",
+      "Mystery"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/2/4/0/2/8/924028-kishkindha-kaandam-0-230-0-345-crop.jpg?v=acfeca0857",
+    "releaseDate": "2024-09-12",
+    "runTime": 125,
+    "name": "Kishkindha Kaandam",
+    "originalName": "കിഷ്കിന്ധാ കാണ്ഡം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "the-greatest-of-all-time",
+    "average": 2.48,
+    "total": 25437,
+    "half": 1434,
+    "one": 2066,
+    "one_half": 1961,
+    "two": 4680,
+    "two_half": 4721,
+    "three": 5416,
+    "three_half": 2573,
+    "four": 1612,
+    "four_half": 329,
+    "five": 645,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "director": {
+      "/director/venkat-prabhu/": "Venkat Prabhu"
+    },
+    "genre": [
+      "Thriller",
+      "Action",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/1/8/0/2/1/1018021-the-greatest-of-all-time-0-230-0-345-crop.jpg?v=9ce4f6a6d4",
+    "releaseDate": "2024-09-05",
+    "runTime": 183,
+    "name": "The Greatest of All Time",
+    "originalName": "த கிரேட்டஸ்ட் ஆஃப் ஆல் டைம்",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "bharathanatyam-2024",
+    "average": 3.2,
+    "total": 2411,
+    "half": 11,
+    "one": 22,
+    "one_half": 55,
+    "two": 171,
+    "two_half": 401,
+    "three": 1015,
+    "three_half": 462,
+    "four": 227,
+    "four_half": 21,
+    "five": 26,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "director": {
+      "/director/krishnadas-murali/": "Krishnadas Murali"
+    },
+    "genre": [
+      "Comedy",
+      "Drama"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/2/0/2/4/9/0/1202490-bharathanatyam-2024-0-230-0-345-crop.jpg?v=e8daddeffe",
+    "releaseDate": "2024-08-30",
+    "runTime": 121,
+    "name": "Bharathanatyam",
+    "originalName": "ഭരതനാട്യം",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "virunnu",
+    "half": 35,
+    "one": 20,
+    "one_half": 8,
+    "two": 13,
+    "two_half": 4,
+    "three": 3,
+    "four": 1,
+    "five": 1,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "director": {
+      "/director/kannan-thamarakkulam/": "Kannan Thamarakkulam"
+    },
+    "genre": [
+      "Drama",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/7/2/3/8/5/972385-virunnu-0-230-0-345-crop.jpg?v=a4b6d63b7c",
+    "releaseDate": "2024-08-29",
+    "runTime": 124,
+    "name": "Virunnu",
+    "originalName": "വിരുന്ന്",
+    "releaseYear": 2024
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "hunt-2024",
+    "half": 62,
+    "one": 76,
+    "one_half": 33,
+    "two": 45,
+    "two_half": 18,
+    "three": 14,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "director": {
+      "/director/shaji-kailas/": "Shaji Kailas"
+    },
+    "genre": [
+      "Horror",
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/6/0/7/6/3/960763-hunt-2024-0-230-0-345-crop.jpg?v=db1ac0e66a",
+    "releaseDate": "2024-08-23",
+    "releaseYear": 2024,
+    "name": "Hunt",
+    "three_half": 3,
+    "four": 2,
+    "average": 2.61,
+    "total": 253
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "paalum-pazhavum",
+    "half": 40,
+    "one": 56,
+    "one_half": 75,
+    "two": 87,
+    "two_half": 54,
+    "three": 52,
+    "three_half": 16,
+    "four": 13,
+    "five": 4,
+    "last_updated_at": "2026-01-09T09:24+05:30",
+    "director": {
+      "/director/v-k-prakash/": "V. K. Prakash"
+    },
+    "genre": [
+      "Comedy",
+      "Romance"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/1/2/8/7/1/7/1128717-paalum-pazhavum-0-230-0-345-crop.jpg?v=1d237e97a6",
+    "four_half": 3,
+    "releaseDate": "2024-08-23",
+    "runTime": 145,
+    "name": "Paalum Pazhavum",
+    "originalName": "പാലും പഴവും",
+    "releaseYear": 2024,
+    "average": 2.77,
+    "total": 400
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "thaanara",
+    "half": 77,
+    "one": 66,
+    "one_half": 25,
+    "two": 43,
+    "two_half": 33,
+    "three": 24,
+    "three_half": 7,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "director": {
+      "/director/haridas-1/": "Haridas"
+    },
+    "genre": [
+      "Drama",
+      "Comedy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/1/0/1/1/5/6/0/1011560-thaanara-0-230-0-345-crop.jpg?v=e25486affe",
+    "releaseDate": "2024-08-23",
+    "runTime": 118,
+    "four": 9,
+    "name": "Thaanara",
+    "originalName": "താനാരാ",
+    "releaseYear": 2024,
+    "five": 1,
+    "average": 2.68,
+    "total": 284
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "footage-2024",
+    "half": 29,
+    "one": 56,
+    "one_half": 50,
+    "two": 101,
+    "two_half": 48,
+    "three": 61,
+    "three_half": 20,
+    "four": 19,
+    "four_half": 2,
+    "five": 4,
+    "last_updated_at": "2026-01-09T09:26+05:30",
+    "director": {
+      "/director/saiju-sreedharan/": "Saiju Sreedharan"
+    },
+    "genre": [
+      "Thriller"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/9/9/5/2/6/1/995261-footage-2024-0-230-0-345-crop.jpg?v=c035e553a4",
+    "releaseDate": "2024-08-23",
+    "runTime": 124,
+    "name": "Footage",
+    "originalName": "ഫൂട്ടേജ്",
+    "releaseYear": 2024,
+    "average": 2.86,
+    "total": 390
+  },
+  {
+    "enable": true,
+    "ltrbxd_slug": "manichitrathazhu",
+    "last_updated_at": "2026-01-09T09:27+05:30",
+    "average": 4.03,
+    "total": 10030,
+    "half": 27,
+    "one": 36,
+    "one_half": 41,
+    "two": 123,
+    "two_half": 142,
+    "three": 498,
+    "three_half": 852,
+    "four": 2620,
+    "four_half": 1689,
+    "five": 4002,
+    "director": {
+      "/director/fazil/": "Fazil"
+    },
+    "genre": [
+      "Horror",
+      "Thriller",
+      "Fantasy"
+    ],
+    "image": "https://a.ltrbxd.com/resized/film-poster/7/0/8/1/8/70818-manichitrathazhu-0-230-0-345-crop.jpg?v=855b51d051",
+    "releaseDate": "1993-12-25",
+    "runTime": 169,
+    "name": "Manichitrathazhu",
+    "originalName": "മണിച്ചിത്രത്താഴ്",
+    "releaseYear": 1993
+  }
+]
