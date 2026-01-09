@@ -4,3 +4,4 @@ node_modules
 *.sh
 export-*
 package-lock.json
+/store/
